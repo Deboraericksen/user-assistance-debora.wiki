@@ -1,6 +1,6 @@
 ![VTEX](https://github.com/Deboraericksen/user-assistance-debora/blob/main/vtex.png)
 
-# VTEX - I'm your new Technical Writer
+# I'm your new Technical Writer
 ## Why should I be a part of VTEX?
 
 | Reason 1 | Reason 2 | Reason 3 | Reason 4 |
