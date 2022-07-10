@@ -77,7 +77,7 @@ Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza de q
 
 ![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
 
-
+![Gabrielle Nunes 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.20.png)
 
 Sim, Gabrielle! Você está certíssima! **Tudo que precisamos é de (amor e) vontade!**
 
