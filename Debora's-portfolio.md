@@ -22,6 +22,13 @@
 3. Basic knowledge of GitHub
 4. Basic knowledge of SCRUM
 
+## How am I perfecting myself?
+
+1. Currently taking the course Technical Writing: How to write software documentation
+2. Currently taking the course Google UX Design Professional Certificate
+3. Currently reading The Product is Docs by Christopher Gales 
+4. Finished the course API Technical Writing: JSON and XML for writers
+5. Next on my list: course on API Technical Writing: REST for writers 
 
 ## Why did I choose VTex?
 
