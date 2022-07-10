@@ -27,8 +27,6 @@
 
 **2**. Habilidade em lidar com diferentes públicos e demandas
 
-**3**. Excelente habilidade com escrita em Português e Inglês
-
 **4**. Comunicadora competente
 
 **5**. Amante da tecnologia
@@ -44,13 +42,15 @@
 
 **1**. Conhecimento básico de documentação de API com JSON e XML
 
-**2**. Conhecimento básico de heurísticas de UX
+**2**. Excelente habilidade com escrita em Português e Inglês
 
-**3**. Conhecimento básico de GitHub
+**3**. Conhecimento básico de heurísticas de UX
 
-**4**. Conhecimento de SCRUM
+**4**. Conhecimento básico de GitHub
 
-**5**. Inglês fluente
+**5**. Conhecimento de SCRUM
+
+**6**. Inglês fluente
 
 ## Como eu tenho me aperfeiçoado?
 
