@@ -5,7 +5,7 @@
 --- | --- | --- | --- 
 | I'm curious and challenge driven | I'm a fast learner | I'm organised and punctual | I'm a team player and can also work on my own |
 
-## What are my skills?
+## What are my soft skills?
 
 1. Ability to turn complicated information into simple information
 2. Excellent writing skills in Portuguese and English
@@ -14,6 +14,14 @@
 5. Fluent in English
 6. Technology lover
 7. Great listener
+
+## What are my hard skills?
+
+1. Basic knowledge of API documentation using JSON and XML
+2. Basic knowledge of UX heuristics 
+3. Basic knowledge of GitHub
+4. Basic knowledge of SCRUM
+
 
 ## Why did I choose VTex?
 
