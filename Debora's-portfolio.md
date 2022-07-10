@@ -29,13 +29,13 @@
 
 **4**. Attentive to details
 
-**5**. Fluent in English
+**5**. Sympathetic listener
 
-**6**. Technology lover
+**6**. Fluent in English
 
-**7**. Research lover
+**7**. Technology lover
 
-**8**. Great listener
+**8**. Research lover
 
 ## What are my hard skills?
 
