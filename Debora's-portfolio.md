@@ -10,4 +10,4 @@
 ![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.54.55.png)
 ![Geraldo Thomaz 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
 
-According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqTIzuOn5s8)
+According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqTIzuOn5s8), the most challenging part of starting and keeping a software company is acquiring talent. However, he points out that VTex will not complain about that. On the contrary, they will produce, train, empower and stimulate the pool of talent they need to be the company they envision.
