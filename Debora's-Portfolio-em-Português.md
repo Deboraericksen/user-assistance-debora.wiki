@@ -13,7 +13,7 @@
 
 **1**. 13 anos de experiência ensinando Inglês para pessoas de todas as idades e diferentes níveis
 
-**2**. Graduada e especialista em ensino de Inglês pela UFMG
+**2**. Graduação e especialização em ensino de Inglês pela UFMG
 
 **3**. Certificados de Inglês Avançado e Proficiência 
 
@@ -25,19 +25,21 @@
 
 **1**. Habilidade em transformar informação complicada em informação simples
 
-**2**. Excelente habilidade com escrita em Português e Inglês
+**2**. Habilidade em lidar com diferentes públicos e demandas
 
-**3**. Comunicadora competente
+**3**. Excelente habilidade com escrita em Português e Inglês
 
-**4**. Amante da tecnologia
+**4**. Comunicadora competente
 
-**5**. Pesquisadora nata
+**5**. Amante da tecnologia
 
-**6**. Atenta a detalhes
+**6**. Pesquisadora nata
 
-**7**. Escuta empática
+**7**. Atenta a detalhes
 
-**8**. Inglês fluente
+**8**. Escuta empática
+
+**9**. Inglês fluente
 
 ## Quais são as minhas _hard skills_?
 
