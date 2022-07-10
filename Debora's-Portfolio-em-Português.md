@@ -20,3 +20,21 @@
 **4**. Diversos trabalhos como tradutora e intérprete
 
 **5**. Um ano e meio de trabalho remoto
+
+## Quais são as minhas soft skills?
+
+**1**. Habilidade em transformar informação complicada em informação simples
+
+**2**. Excelente habilidade com escrita em Português e Inglês
+
+**3**. Comunicadora competente
+
+**4**. Amante da tecnologia
+
+**5**. Pesquisadora nata
+
+**6**. Atenta a detalhes
+
+**7**. Escuta empática
+
+**8**. Inglês fluente
