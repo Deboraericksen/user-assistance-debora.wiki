@@ -25,15 +25,15 @@
 
 **2**. Ability to deal with diverse people and various demands
 
-**4**. Competent communicator
+**3**. Competent communicator
 
-**5**. Sympathetic listener
+**4**. Sympathetic listener
 
-**6**. Attentive to details
+**5**. Attentive to details
 
-**8**. Technology lover
+**6**. Technology lover
 
-**9**. Research lover
+**7**. Research lover
 
 ## What are my hard skills?
 
