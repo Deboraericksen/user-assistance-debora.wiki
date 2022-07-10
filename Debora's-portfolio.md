@@ -39,15 +39,15 @@
 
 **1**. Basic knowledge of API documentation using JSON and XML
 
-**3**. Excellent writing skills in Portuguese and English
+**2**. Excellent writing skills in Portuguese and English
 
-**2**. Basic knowledge of UX heuristics 
+**3**. Basic knowledge of UX heuristics 
 
-**3**. Basic knowledge of GitHub
+**4**. Basic knowledge of GitHub
 
-**4**. Basic knowledge of SCRUM
+**5**. Basic knowledge of SCRUM
 
-**5**. Fluent in English
+**6**. Fluent in English
 
 ## How am I perfecting myself?
 
