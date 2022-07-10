@@ -83,3 +83,5 @@ Sim, Gabrielle! Você está certíssima! Tudo que precisamos é de (amor e) vont
 ## Vamos lá, VTEX!
 
 **Me escolham! Eu estou pronta! **
+
+![Me escolham!](https://github.com/Deboraericksen/user-assistance-debora/blob/main/WhatsApp%20Image%202022-07-10%20at%2016.15.01.jpeg)
