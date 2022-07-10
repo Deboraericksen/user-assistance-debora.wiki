@@ -5,6 +5,14 @@
 --- | --- | --- | --- 
 | I'm curious and challenge driven | I'm a fast learner | I'm organised and punctual | I'm a team player and can also work on my own |
 
+## Where do I come from?
+
+1. English teacher with 13 years of experience teaching people of all ages and levels
+2. Graduated and specialised in English teaching from UFMG
+3. Advanced and Proficiency certificates of English
+4. Worked as interpreter and translator EN-PT
+
+
 ## What are my soft skills?
 
 1. Ability to turn complicated information into simple information
@@ -14,6 +22,7 @@
 5. Fluent in English
 6. Technology lover
 7. Great listener
+8. Nature lover
 
 ## What are my hard skills?
 
