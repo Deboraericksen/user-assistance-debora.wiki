@@ -33,9 +33,9 @@
 
 **6**. Technology lover
 
-**7**. Great listener
+**7**. Research lover
 
-**8**. Nature lover
+**8**. Great listener
 
 ## What are my hard skills?
 
