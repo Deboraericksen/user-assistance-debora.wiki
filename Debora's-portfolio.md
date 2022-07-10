@@ -39,34 +39,41 @@
 
 ## What are my hard skills?
 
-1. Basic knowledge of API documentation using JSON and XML
-2. Basic knowledge of UX heuristics 
-3. Basic knowledge of GitHub
-4. Basic knowledge of SCRUM
+**1**. Basic knowledge of API documentation using JSON and XML
+
+**2**. Basic knowledge of UX heuristics 
+
+**3**. Basic knowledge of GitHub
+
+**4**. Basic knowledge of SCRUM
 
 ## How am I perfecting myself?
 
-1. Currently taking the course Technical Writing: How to write software documentation
-2. Currently taking the course Google UX Design Professional Certificate
-3. Currently reading The Product is Docs by Christopher Gales 
-4. Finished the course API Technical Writing: JSON and XML for writers
-5. Next on my list: course on API Technical Writing: REST for writers 
+**1**. Currently taking the course Technical Writing: How to write software documentation
+
+**2**. Currently taking the course Google UX Design Professional Certificate
+
+**3**. Currently reading The Product is Docs by Christopher Gales 
+
+**4**. Finished the course API Technical Writing: JSON and XML for writers
+
+**5**. Next on my list: course on API Technical Writing: REST for writers 
 
 ## Not convinced yet?
 
 ![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.54.55.png)
 ![Geraldo Thomaz 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
 
-According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqTIzuOn5s8), the most challenging part of starting and keeping a software company is acquiring talent. However, he points out that VTEX will not complain about that. On the contrary, they will produce, train, empower and stimulate the pool of talent they need to be the company they envision.
-So, although I may not have all the hard skills yet, I'm sure I am one of these talented people that VTEX should invest in. I can assure you that I'm definitely up to the task.
+According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqTIzuOn5s8), **the most challenging part** of starting and keeping a software company is **acquiring talent**. However, he points out that VTEX will not complain about that. On the contrary, they will **produce, train, empower and stimulate the pool of talent they need** to be the company they envision.
+So, although I may not have all the hard skills yet, I'm sure **I am this talented person that VTEX should invest in**. I can assure you that I'm definitely up to the task.
 
 ![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
 ![Gabrielle Nunes 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.20.png)
 
-Yes, Gabrielle, you're right! All we need is (love) and desire!
+Yes, Gabrielle, you're right! **All we need is (love) and desire!**
 
 ### Come on, VTEX! 
 
-Pick me! I'm ready for you!
+**Pick me! I'm ready for you!**
 
 ![Pick me](https://github.com/Deboraericksen/user-assistance-debora/blob/main/WhatsApp%20Image%202022-07-10%20at%2016.15.01.jpeg)
