@@ -22,3 +22,9 @@ Here is my documentation.
 ![This is a meteor striking Earth](https://github.com/Deboraericksen/user-assistance-debora/blob/main/meteor.jpeg)
 
 [deboraleitef@gmail.com](mailto:deboraleitef@gmail.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
