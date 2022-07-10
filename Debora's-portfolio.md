@@ -76,7 +76,7 @@ So, although I may not have all the hard skills yet, I'm sure **I am this talent
 
 Yes, Gabrielle, you're right! **All we need is (love) and desire!**
 
-### Come on, VTEX! 
+##  Come on, VTEX! 
 
 **Pick me! I'm ready for you!**
 
