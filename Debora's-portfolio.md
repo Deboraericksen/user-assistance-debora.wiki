@@ -25,8 +25,6 @@
 
 **2**. Ability to deal with diverse people and various demands
 
-**3**. Excellent writing skills in Portuguese and English
-
 **4**. Competent communicator
 
 **5**. Sympathetic listener
@@ -40,6 +38,8 @@
 ## What are my hard skills?
 
 **1**. Basic knowledge of API documentation using JSON and XML
+
+**3**. Excellent writing skills in Portuguese and English
 
 **2**. Basic knowledge of UX heuristics 
 
