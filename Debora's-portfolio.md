@@ -1,3 +1,4 @@
+![VTEX](https://github.com/Deboraericksen/user-assistance-debora/blob/main/vtex.png)
 # VTEX - I'm your new Technical Writer
 ## Why should VTEX hire me?
 
