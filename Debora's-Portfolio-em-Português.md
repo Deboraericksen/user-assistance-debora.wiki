@@ -75,3 +75,11 @@ Entretanto, a VTEX não irá reclamar da falta de talentos. Ao contrário, eles 
 Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza de que eu sou essa pessoa talentosa em quem a VTEX deve investir. Eu posso lhes garantir que sou capaz de cumprir esse desafio. 
 
 ![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
+
+![Gabrielle Nunes 3](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
+
+Sim, Gabrielle! Você está certíssima! Tudo que precisamos é de (amor e) vontade!
+
+## Vamos lá, VTEX!
+
+**Me escolham! Eu estou pronta! **
