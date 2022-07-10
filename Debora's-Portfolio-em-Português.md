@@ -27,15 +27,15 @@
 
 **2**. Habilidade em lidar com diferentes públicos e demandas
 
-**4**. Comunicadora competente
+**3**. Comunicadora competente
 
-**5**. Amante da tecnologia
+**4**. Amante da tecnologia
 
-**6**. Pesquisadora nata
+**5**. Pesquisadora nata
 
-**7**. Atenta a detalhes
+**6**. Atenta a detalhes
 
-**8**. Escuta empática
+**7**. Escuta empática
 
 
 ## Quais são as minhas _hard skills_?
