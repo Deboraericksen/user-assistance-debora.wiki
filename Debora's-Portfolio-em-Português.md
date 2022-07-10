@@ -55,7 +55,7 @@
 
 **2**. Atualmente fazendo Curso da Google de Design Profissional de UX
 
-**3**. Atualmente lendo o livro Products is Docs de Christopher Gales
+**3**. Atualmente lendo o livro _Products is Docs_ de Christopher Gales
 
 **4**. Curso finalizado de Documentação de API com JSON e XML
 
