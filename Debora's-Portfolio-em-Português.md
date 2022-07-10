@@ -1,4 +1,4 @@
-![VTEX]((https://github.com/Deboraericksen/user-assistance-debora/blob/main/vtex.png)!
+![VTEX](https://github.com/Deboraericksen/user-assistance-debora/blob/main/vtex.png)
 
 # Eu sou sua nova Redatora Técnica
 
