@@ -66,7 +66,7 @@
 
 According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqTIzuOn5s8), **the most challenging part** of starting and keeping a software company is **acquiring talent**. 
 
-However, he points out that VTEX will not complain about that. On the contrary, they will **produce, train, empower and stimulate the pool of talent they need** to be the company they envision.
+However, he points out that VTEX will not complain about that. On the contrary, they will **produce, train, empower and stimulate the pool of talent needed** to be the company they envision.
 
 ***
 So, although I may not have all the hard skills yet, I'm sure **I am this talented person that VTEX should invest in**. I can assure you that I'm definitely up to the task.
