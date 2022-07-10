@@ -68,6 +68,7 @@
 ![Geraldo Thomaz 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
 
 De acordo com Geraldo Thomaz, [nesse vídeo](https://www.youtube.com/watch?v=NqTIzuOn5s8), **um dos maiores desafios** ao montar e manter uma empresa de software é **conseguir talentos**.
+
 Entretanto, a VTEX não irá reclamar da falta de talentos. Ao contrário, **eles irão produzir, treinar, capacitar e incentivar o _pool_ de talentos necessário** para ser a empresa líder que eles envisionam.
 
 
