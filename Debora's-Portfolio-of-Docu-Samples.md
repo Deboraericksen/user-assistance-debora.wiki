@@ -13,4 +13,4 @@ Here is my documentation.
 
 ![This is a meteor striking Earth](https://github.com/Deboraericksen/user-assistance-debora/blob/main/meteor.jpeg)
 
-[deboraleitef@gmail.com](mailtodeboraleitef@gmail.com)
+[deboraleitef@gmail.com](mailto:deboraleitef@gmail.com)
