@@ -48,3 +48,6 @@ According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqT
 So, although I may not have all the hard skills yet, I'm sure I am one of these talented people that VTex should invest in. I can assure that I'm definitely up to the task.
 
 ![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
+![Gabrielle Nunes 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.20.png)
+
+Yes, Gabrielle, you're right! 
