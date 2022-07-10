@@ -33,8 +33,6 @@
 
 **6**. Attentive to details
 
-**7**. Fluent in English
-
 **8**. Technology lover
 
 **9**. Research lover
@@ -48,6 +46,8 @@
 **3**. Basic knowledge of GitHub
 
 **4**. Basic knowledge of SCRUM
+
+**5**. Fluent in English
 
 ## How am I perfecting myself?
 
