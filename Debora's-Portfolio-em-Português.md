@@ -63,4 +63,3 @@
 
 ## Ainda não estão convencidos?
 
-![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)!
