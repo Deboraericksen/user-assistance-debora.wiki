@@ -13,7 +13,7 @@
 2. Graduated and specialised in English teaching from UFMG
 3. Advanced and Proficiency certificates of English
 4. Worked as interpreter and translator EN-PT
-5. One and half year working remotely
+5. One and a half year working remotely
 
 ## What are my soft skills?
 
