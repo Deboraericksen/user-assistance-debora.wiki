@@ -9,11 +9,11 @@
 
 ## Where do I come from?
 
-1. English teacher with 13 years of experience teaching people of all ages and levels
-2. Graduated and specialised in English teaching from UFMG
-3. Advanced and Proficiency certificates of English
-4. Been working as interpreter and translator EN-PT
-5. One and a half year working remotely
+**1**. English teacher with 13 years of experience teaching people of all ages and levels
+**2**. Graduated and specialised in English teaching from UFMG
+**3**. Advanced and Proficiency certificates of English
+**4**. Been working as interpreter and translator EN-PT
+**5**. One and a half year working remotely
 
 ## What are my soft skills?
 
