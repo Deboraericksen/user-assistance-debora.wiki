@@ -12,7 +12,7 @@
 2. Graduated and specialised in English teaching from UFMG
 3. Advanced and Proficiency certificates of English
 4. Worked as interpreter and translator EN-PT
-
+5. One and half year working remotely
 
 ## What are my soft skills?
 
@@ -55,4 +55,6 @@ Yes, Gabrielle, you're right! All we need is (love) and desire!
 
 ### Come on, VTEX! 
 
-Pick me! 
+Pick me! I'm ready for you!
+
+![Pick me](https://github.com/Deboraericksen/user-assistance-debora/blob/main/WhatsApp%20Image%202022-07-10%20at%2016.15.01.jpeg)
