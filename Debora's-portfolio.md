@@ -27,9 +27,9 @@
 
 **3**. Competent communicator
 
-**4**. Attentive to details
+**4**. Sympathetic listener
 
-**5**. Sympathetic listener
+**5**. Attentive to details
 
 **6**. Fluent in English
 
