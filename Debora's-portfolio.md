@@ -21,14 +21,21 @@
 
 ## What are my soft skills?
 
-1. Ability to turn complicated information into simple information
-2. Excellent writing skills in Portuguese and English
-3. Competent communicator
-4. Attentive to details
-5. Fluent in English
-6. Technology lover
-7. Great listener
-8. Nature lover
+**1**. Ability to turn complicated information into simple information
+
+**2**. Excellent writing skills in Portuguese and English
+
+**3**. Competent communicator
+
+**4**. Attentive to details
+
+**5**. Fluent in English
+
+**6**. Technology lover
+
+**7**. Great listener
+
+**8**. Nature lover
 
 ## What are my hard skills?
 
