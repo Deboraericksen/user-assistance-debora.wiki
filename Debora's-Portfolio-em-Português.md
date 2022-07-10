@@ -64,7 +64,8 @@
 ## Ainda não estão convencidos?
 
 ![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.54.55.png)
-https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png
+
+![Geraldo Thomaz 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
 
 De acordo com Geraldo Thomaz, [nesse vídeo](https://www.youtube.com/watch?v=NqTIzuOn5s8), um dos maiores desafios ao montar e manter uma empresa de software é absorver talentos.
 Entretanto, a VTEX não irá reclamar da falta de talentos. Ao contrário, eles irão produzir, treinar, capacitar e incentivar o _pool_ de talentos necessário para ser a empresa líder que eles envisionam.
@@ -73,3 +74,4 @@ Entretanto, a VTEX não irá reclamar da falta de talentos. Ao contrário, eles 
 ***
 Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza de que eu sou essa pessoa talentosa em quem a VTEX deve investir. Eu posso lhes garantir que sou capaz de cumprir esse desafio. 
 
+![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
