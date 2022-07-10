@@ -60,3 +60,6 @@
 **4**. Curso finalizado de Documentação de API com JSON e XML
 
 **5**. Próximo curso: Documentação de API com REST
+
+## Ainda não estão convencidos?
+
