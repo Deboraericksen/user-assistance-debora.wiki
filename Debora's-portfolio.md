@@ -23,19 +23,21 @@
 
 **1**. Ability to turn complicated information into simple information
 
-**2**. Excellent writing skills in Portuguese and English
+**2**. Ability to deal with diverse people and various demands
 
-**3**. Competent communicator
+**3**. Excellent writing skills in Portuguese and English
 
-**4**. Sympathetic listener
+**4**. Competent communicator
 
-**5**. Attentive to details
+**5**. Sympathetic listener
 
-**6**. Fluent in English
+**6**. Attentive to details
 
-**7**. Technology lover
+**7**. Fluent in English
 
-**8**. Research lover
+**8**. Technology lover
+
+**9**. Research lover
 
 ## What are my hard skills?
 
