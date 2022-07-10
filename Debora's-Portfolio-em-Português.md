@@ -39,7 +39,6 @@
 
 **8**. Escuta empática
 
-**9**. Inglês fluente
 
 ## Quais são as minhas _hard skills_?
 
@@ -50,6 +49,8 @@
 **3**. Conhecimento básico de GitHub
 
 **4**. Conhecimento de SCRUM
+
+**5**. Inglês fluente
 
 ## Como eu tenho me aperfeiçoado?
 
