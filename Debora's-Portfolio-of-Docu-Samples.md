@@ -25,6 +25,6 @@ Here is my documentation.
 
 <div align="left">
       <a href="https://https://www.youtube.com/watch?v=NqTIzuOn5s8">
-         <img src="https://https://www.youtube.com/watch?v=NqTIzuOn5s8" style="width:100%;">
+         <img src="" style="width:100%;">
       </a>
 </div>
