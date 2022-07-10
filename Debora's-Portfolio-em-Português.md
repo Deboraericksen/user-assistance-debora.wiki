@@ -21,7 +21,7 @@
 
 **5**. Um ano e meio de trabalho remoto
 
-## Quais são as minhas soft skills?
+## Quais são as minhas _soft skills_?
 
 **1**. Habilidade em transformar informação complicada em informação simples
 
@@ -38,3 +38,25 @@
 **7**. Escuta empática
 
 **8**. Inglês fluente
+
+## Quais são as minhas _hard skills_?
+
+**1**. Conhecimento básico de documentação de API com JSON e XML
+
+**2**. Conhecimento básico de heurísticas de UX
+
+**3**. Conhecimento básico de GitHub
+
+**4**. Conhecimento de SCRUM
+
+## Como eu tenho me aperfeiçoado?
+
+**1**. Atualmente fazendo curso de Redação Técnica: Documentação de software
+
+**2**. Atualmente fazendo Curso da Google de Design Profissional de UX
+
+**3**. Atualmente lendo o livro Products is Docs de Christopher Gales
+
+**4**. Curso finalizado de Documentação de API com JSON e XML
+
+**5**. Próximo curso: Documentação de API com REST
