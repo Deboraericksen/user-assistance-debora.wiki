@@ -12,3 +12,5 @@ Here is my documentation.
 | col1 text | col2 text | col3 text |
 
 ![This is a meteor striking Earth](https://github.com/Deboraericksen/user-assistance-debora/blob/main/meteor.jpeg)
+
+[deboraleitef@gmail.com](mailtodeboraleitef@gmail.com)
