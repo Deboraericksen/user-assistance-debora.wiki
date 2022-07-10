@@ -74,7 +74,7 @@ So, although I may not have all the hard skills yet, I'm sure **I am this talent
 ![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
 ![Gabrielle Nunes 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.20.png)
 
-Yes, Gabrielle, you're right! **All we need is (love) and desire!**
+Yes, Gabrielle, you're right! **All we need is (love and) desire!**
 
 ##  Come on, VTEX! 
 
