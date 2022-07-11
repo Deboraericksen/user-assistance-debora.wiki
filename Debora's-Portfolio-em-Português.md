@@ -15,11 +15,9 @@
 
 **2**. Graduação e especialização em ensino de Inglês pela UFMG
 
-**3**. Certificados de Inglês Avançado e Proficiência 
+**3**. Diversos trabalhos como tradutora e intérprete
 
-**4**. Diversos trabalhos como tradutora e intérprete
-
-**5**. Um ano e meio de trabalho remoto
+**4**. Um ano e meio de trabalho remoto
 
 ## Quais são as minhas _soft skills_?
 
@@ -47,25 +45,30 @@
 
 **2**. Excelente habilidade com escrita em Português e Inglês
 
-**3**. Conhecimento básico de heurísticas de UX
+**3**. Certificados de Inglês Avançado e Proficiência 
 
-**4**. Conhecimento básico de GitHub
+**4**. Conhecimento básico de heurísticas de UX
 
-**5**. Conhecimento de SCRUM
+**5**. Conhecimento básico de Programação
 
-**6**. Inglês fluente
+**6**. Conhecimento básico de GitHub
+
+**7**. Conhecimento de SCRUM
+
 
 ## Como eu tenho me aperfeiçoado?
 
-**1**. Atualmente fazendo curso de Redação Técnica: Documentação de software
+**1**. Atualmente lendo o livro _The Products is Docs_ de Christopher Gales
 
-**2**. Atualmente fazendo Curso da Google de Design Profissional de UX
+**2**. Atualmente fazendo curso de Redação Técnica: Documentação de software
 
-**3**. Atualmente lendo o livro _The Products is Docs_ de Christopher Gales
+**3**. Atualmente fazendo curso da Google de Design Profissional de UX
 
-**4**. Curso finalizado de Documentação de API com JSON e XML
+**4**. Atualmente fazendo curso de Fundamentos da Programação
 
-**5**. Próximo curso: Documentação de API com REST
+**5**. Curso finalizado de Documentação de API com JSON e XML
+
+**6**. Próximo curso: Documentação de API com REST
 
 ## Ainda não estão convencidos?
 
