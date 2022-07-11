@@ -13,6 +13,8 @@
 
 **1**. 13 anos de experiência ensinando Inglês para pessoas de todas as idades e diferentes níveis
 
+**2**. Quase 1 ano de experiência morando no TEXAS, trabalhando como AuPair.
+
 **2**. Graduação e especialização em ensino de Inglês pela UFMG
 
 **3**. Diversos trabalhos como tradutora e intérprete
