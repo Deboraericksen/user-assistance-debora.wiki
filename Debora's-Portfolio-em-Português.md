@@ -29,7 +29,7 @@
 
 **3**. Habilidade em comunicar com clareza e objetividade
 
-**4**. Habilidade em planejamento 
+**4**. Experiência e habilidade em planejamento 
 
 **5**. Escuta empática e atenta
 
