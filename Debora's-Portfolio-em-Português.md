@@ -27,15 +27,18 @@
 
 **2**. Habilidade em lidar com diferentes públicos e demandas
 
-**3**. Comunicadora competente
+**3**. Habilidade em comunicar com clareza e objetividade
 
-**4**. Amante da tecnologia
+**4**. Habilidade em planejamento 
 
-**5**. Pesquisadora nata
+**5**. Escuta empática e atenta
 
-**6**. Atenta a detalhes
+**6**. Amante da tecnologia
 
-**7**. Escuta empática
+**7**. Atenta a detalhes
+
+**8**. Eterna aprendiz
+
 
 
 ## Quais são as minhas _hard skills_?
@@ -58,7 +61,7 @@
 
 **2**. Atualmente fazendo Curso da Google de Design Profissional de UX
 
-**3**. Atualmente lendo o livro _Products is Docs_ de Christopher Gales
+**3**. Atualmente lendo o livro _The Products is Docs_ de Christopher Gales
 
 **4**. Curso finalizado de Documentação de API com JSON e XML
 
