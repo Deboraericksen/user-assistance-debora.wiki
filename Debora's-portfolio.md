@@ -59,11 +59,11 @@
 
 **3**. Currently taking the course Fundamentos da Programação
 
-**3**. Currently reading The Product is Docs by Christopher Gales 
+**4**. Currently reading The Product is Docs by Christopher Gales 
 
-**4**. Finished the course API Technical Writing: JSON and XML for writers
+**5**. Finished the course API Technical Writing: JSON and XML for writers
 
-**5**. Next on my list: course on API Technical Writing: REST for writers 
+**6**. Next on my list: course on API Technical Writing: REST for writers 
 
 ## Not convinced yet?
 
