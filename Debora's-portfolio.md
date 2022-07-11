@@ -3,9 +3,9 @@
 # I am your new Technical Writer
 ## Why should I be a part of VTEX?
 
-| Reason 1 | Reason 2 | Reason 3 | Reason 4 | Reason 5 |
---- | --- | --- | --- | ---
-| I'm curious and challenge driven | I'm a fast and lifelong learner | I'm organised and punctual | I'm a team player and can also work on my own | I enjoy planning but can also make fast decisions
+| Reason 1 | Reason 2 | Reason 3 | Reason 4 | Reason 5 | Reason 6 | Reason 7
+--- | --- | --- | --- | --- | --- | ---
+| I'm curious and goal oriented | I'm a fast and lifelong learner | I'm organised and punctual | I'm a team player and can also work on my own | I enjoy planning but can also make fast decisions | I'm flexible and adaptable | I'm fearless and challenge driven
 
 ## Where do I come from?
 
