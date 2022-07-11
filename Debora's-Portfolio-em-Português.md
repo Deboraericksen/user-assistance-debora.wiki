@@ -15,11 +15,11 @@
 
 **2**. Quase 1 ano de experiência morando no TEXAS, trabalhando como AuPair.
 
-**2**. Graduação e especialização em ensino de Inglês pela UFMG
+**3**. Graduação e especialização em ensino de Inglês pela UFMG
 
-**3**. Diversos trabalhos como tradutora e intérprete
+**4**. Diversos trabalhos como tradutora e intérprete
 
-**4**. Um ano e meio de trabalho remoto
+**5**. Um ano e meio de trabalho remoto
 
 ## Quais são as minhas _soft skills_?
 
