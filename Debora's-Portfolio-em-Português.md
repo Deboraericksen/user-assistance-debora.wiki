@@ -5,9 +5,9 @@
 ## Por que eu devo fazer parte da VTEX?
 
 
-| Motivo 1 | Motivo 2 | Motivo 3 | Motivo 4 |
---- | --- | --- | ---
-| Sou curiosa e movida por desafios | Aprendo rápido | Sou organizada e pontual | Sei trabalhar em equipe e individualmente
+| Motivo 1 | Motivo 2 | Motivo 3 | Motivo 4 | Motivo 5 | Motivo 6 | Motivo 7
+--- | --- | --- | --- | --- | --- | ---
+| Sou curiosa e gosto de trabalhar com metas | Aprendo rápido e estou sempre aprendendo algo novo | Sou organizada e pontual | Sei trabalhar em equipe e individualmente | Gosto de planejar, mas também sei tomar decisões rápidas | Sou flexível e adaptável | Sou destemida e movida a desafios
 
 ## De onde eu venho?
 
