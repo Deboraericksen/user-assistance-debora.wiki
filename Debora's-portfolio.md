@@ -73,7 +73,9 @@ According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqT
 However, he points out that VTEX will not complain about that. On the contrary, they will **produce, train, empower and stimulate the pool of talent needed** to be the company they envision.
 
 ***
-So, although I may not have all the hard skills yet, I'm sure **I am this talented person that VTEX should invest in**. I can assure you that I'm definitely up to the task.
+So, although I may not have all the hard skills yet, I'm sure **I am this talented person that VTEX should invest in**. I can assure you that my curiosity and eagerness to learn will guide me through the completion of this new and exciting task.
+
+Throughout the last years, **I've been learning about various topics** - from embroidery and gardening to investment and healthy eating. **It is this obsession to learn about anything that I bring to this job.**
 
 ![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
 ![Gabrielle Nunes 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.20.png)
