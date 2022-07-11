@@ -13,11 +13,9 @@
 
 **2**. Graduated and specialised in English teaching from UFMG
 
-**3**. Advanced and Proficiency certificates of English
+**3**. Been working as interpreter and translator EN-PT
 
-**4**. Been working as interpreter and translator EN-PT
-
-**5**. One and a half year working remotely
+**4**. One and a half year working remotely
 
 ## What are my soft skills?
 
@@ -43,13 +41,17 @@
 
 **2**. Excellent writing skills in Portuguese and English
 
-**3**. Basic knowledge of UX heuristics 
+**3**. Advanced and Proficiency certificates of English
 
-**4**. Basic knowledge of GitHub
+**4**. Basic knowledge of UX heuristics 
 
-**5**. Basic knowledge of SCRUM
+**5**. Basic knowledge of Programming
 
-**6**. Fluent in English
+**6**. Basic knowledge of GitHub
+
+**7**. Basic knowledge of SCRUM
+
+
 
 ## How am I perfecting myself?
 
