@@ -57,6 +57,8 @@
 
 **2**. Currently taking the course Google UX Design Professional Certificate
 
+**3**. Currently taking the course Fundamentos da Programação
+
 **3**. Currently reading The Product is Docs by Christopher Gales 
 
 **4**. Finished the course API Technical Writing: JSON and XML for writers
