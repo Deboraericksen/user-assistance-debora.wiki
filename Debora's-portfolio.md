@@ -82,7 +82,7 @@ However, he points out that VTEX will not complain about that. On the contrary, 
 
 ***
 
-Throughout the last years, **I've been learning about various topics** - from, Brazilian Sign Language, embroidery and gardening to investment and healthy eating. **It is this obsession to learn about anything that I bring to this job.**
+Throughout the last years, **I've been learning about various topics** - from Brazilian Sign Language, embroidery and gardening to investment and healthy eating. **It is this obsession to learn about anything that I bring to this job.**
 
 So, although I may not have all the hard skills yet, I'm sure **I am this talented person that VTEX should invest in**. I can assure you that my curiosity and eagerness to learn will guide me through the completion of this new and exciting task.
 
