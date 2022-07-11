@@ -83,7 +83,7 @@ Entretanto, a VTEX não irá reclamar da falta de talentos. Ao contrário, **ele
 
 ***
 
-Durante os últimos anos, **tenho aprendido sobre assuntos diversos** - de bordado e jardinagem à investimento financeiro e alimentação mais saudável. **É essa minha obsessão por aprender sobre todo e qualquer assunto que eu trago para esse novo trabalho.**
+Durante os últimos anos, **tenho aprendido sobre assuntos diversos** - de LIBRAS, bordado e jardinagem à investimento financeiro e alimentação mais saudável. **É essa minha obsessão por aprender sobre todo e qualquer assunto que eu trago para esse novo trabalho.**
 
 Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza de que **eu sou essa pessoa talentosa em quem a VTEX deve investir**. Eu posso lhes garantir que minha curiosidade e vontade de aprender me guiarão no cumprimento desse desafio. 
 
