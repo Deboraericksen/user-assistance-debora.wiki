@@ -79,7 +79,9 @@ Entretanto, a VTEX não irá reclamar da falta de talentos. Ao contrário, **ele
 
 
 ***
-Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza de que **eu sou essa pessoa talentosa em quem a VTEX deve investir**. Eu posso lhes garantir que sou capaz de cumprir esse desafio. 
+Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza de que **eu sou essa pessoa talentosa em quem a VTEX deve investir**. Eu posso lhes garantir que minha curiosidade e vontade de aprender me guiarão no cumprimento desse desafio. 
+
+Durante os últimos anos, tenho aprendido sobre assuntos diversos - de bordado e jardinagem à investimento financeiro e alimentação mais saudável. É essa minha obsessão por aprender sobre todo e qualquer assunto que eu trago para esse novo trabalho. 
 
 ![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
 
