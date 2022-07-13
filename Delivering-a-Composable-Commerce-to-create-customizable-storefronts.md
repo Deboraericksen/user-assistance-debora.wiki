@@ -1,3 +1,5 @@
+# TASK 1
+
 Based on the evolution of IO, VTEX's FastStore is a brand new way of creating and deploying storefronts based on Jamstack frameworks, such as Gatsby and Next.js.
 
 Our components allow you to:
@@ -33,3 +35,6 @@ Our components allow you to:
 _And much more!_
 
 With all these technologies and tools, you can create blazing fast stores, achieving more than 90 on the Lighthouse score and passing Core Web Vitals. This implies and increase in the store's Search Engine Optimization (SEO) score, conversion rate and navigation experience. It also makes it much harder for code changes to break critical user flows.
+
+
+# TASK 2
