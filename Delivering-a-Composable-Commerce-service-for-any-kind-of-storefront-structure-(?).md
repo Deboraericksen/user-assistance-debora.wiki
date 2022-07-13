@@ -13,3 +13,5 @@ Our components allow you to:
 * **Improve the site's implementation speed and number of pluggable resources** at your disposal.
 
 * Have access to **different styling options**.
+
+* Have access to a component library similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page)
