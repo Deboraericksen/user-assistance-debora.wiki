@@ -34,7 +34,7 @@ Our components allow you to:
 
 _And much more!_
 
-With all these technologies and tools, you can create blazing fast stores, achieving more than 90 on the Lighthouse score and passing Core Web Vitals. This implies and increase in the store's Search Engine Optimization (SEO) score, conversion rate and navigation experience. It also makes it much harder for code changes to break critical user flows.
+With all these technologies and tools, you can create blazing fast stores, achieving more than 90 on the Lighthouse score and passing Core Web Vitals. This implies an increase in the store's Search Engine Optimization (SEO) score, conversion rate and navigation experience. It also makes it much harder for code changes to break critical user flows.
 
 
 # TASK 2
