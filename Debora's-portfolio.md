@@ -4,7 +4,7 @@
 # I am your new Technical Writer
 
 
-# What do I know about VTEX?
+##  What do I know about VTEX?
 
 
 VTEX is a leading digital commerce platform with innovative solutions to provide to all kinds of merchants. It has been in the market for over 20 years and has only grown since then.
