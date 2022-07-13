@@ -38,3 +38,9 @@ With all these technologies and tools, you can create blazing fast stores, achie
 
 
 # TASK 2
+
+Technical documents that may be necessary in the future:
+
+* How to build a store using a store framework.
+
+* How to use Starter Packs to create stores.
