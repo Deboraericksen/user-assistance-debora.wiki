@@ -8,3 +8,8 @@ Our components allow you to:
 
 * Build **quality-by-design storefronts**.
 
+* **Choose the framework** that best fits your needs and knowledge.
+
+* **Improve the site's implementation speed and number of pluggable resources** at your disposal.
+
+* Have access to **different styling options**.
