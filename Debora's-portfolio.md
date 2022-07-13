@@ -7,7 +7,11 @@
 # What do I know about VTEX?
 
 
-Leading 
+VTEX is a leading digital commerce platform with innovative solutions to provide to all kinds of merchants. It has been in the market for over 20 years and has only grown since then.
+It invests in its employees and believes in the power of education. One example of this that came to my knowledge is the support to an initiative called Black Tech Writers. Just by watching the video of the introductory class, I could learn so much about the TW job that I wonder how much I would have learned if I had actually taken the course. 
+By watching videos about VTEX and listening to the podcast Beyond Predictable, I could understand more about the company, which made me want to be a part of it.
+Also, by reaching out to VTEX employees on LinkedIn and listening to the podcast The Manuscript, I have had a broader idea of what it is like to work in the company. All the people I have talked to, even former employees, have told me how they enjoy working at VTEX and how learning is a part of their daily routine. 
+Having said all that, I want to tell you why you should choose me as your new technical writer (because I have already chosen VTEX).
 
 
 ## Why should I be a part of VTEX?
