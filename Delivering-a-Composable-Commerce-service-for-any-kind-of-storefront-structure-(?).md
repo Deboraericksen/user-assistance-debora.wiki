@@ -14,4 +14,22 @@ Our components allow you to:
 
 * Have access to **different styling options**.
 
-* Have access to a component library similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page)
+* Have access to a **component library** similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page) to **build stores with simple and performant components**.
+
+* Use the basic components as a skeleton for more complex and custom ones.
+
+* **Have access to Starter Packs** - store templates of specific industries - to begin the creation of custom and fast stores more easily and quickly.
+
+* Observe each deployment's impact on the store through GitHub.
+
+* Have a **fully customizable Continuous Integration (CI) pipeline** provided by VTEX that evaluates the store's performance, code quality and runs end-to-end (E2E) tests. 
+
+* See the impact of each code change.
+
+* Make data-driven decisions around performance and code quality together, for example.
+
+* Track history of chances and help diagnose when and why regressions happened.
+
+_And much more!_
+
+With all these technologies and tools, you can create blazing fast stores, achieving more than 90 on the Lighthouse score and passing Core Web Vitals. This implies and increase in the store's Search Engine Optimization (SEO) score, conversion rate and navigation experience. It also makes it much harder for code changes to break critical user flows.
