@@ -18,7 +18,7 @@ Our components allow you to:
 
 * Build stores with **simple and powerful components** from a library similar to storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page) and use these components as a skeleton to create **more complex and custom ones**.
 
-* Have access to **Starter Packs** - store templates of specific industries - to create custom and fast stores more easily and quickly.
+* Create custom and fast stores more easily and quickly following **Starter Packs** - store templates of specific industries.
 
 * Monitor each **deployment's impact** on the store via GitHub.
 
@@ -39,10 +39,11 @@ With all these technologies and tools, you can create incredibly fast stores tha
 
 Technical documents that may be necessary in the future:
 
-* How to build a store using a store framework.
+* How to build customizable storefronts using Jamstack frameworks
 
-* How to use Starter Packs to create stores.
+* How to build stores using Starter Packs
 
-* How to use a component library to build stores.
+* How to build stores using a component library.
 
 * How to migrate from Legacy Content Management System (CMS) Portal to FastStore.
+
