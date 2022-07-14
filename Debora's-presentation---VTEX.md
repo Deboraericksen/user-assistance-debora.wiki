@@ -4,7 +4,7 @@
 # I am your new Technical Writer
 
 
-##  What do I know about VTEX?
+##  What I know about VTEX
 
 
 VTEX is a leading digital commerce platform with innovative solutions to provide to all kinds of merchants. It has been in the market for over 20 years and has only grown since then.
@@ -18,13 +18,13 @@ Also, by reaching out to VTEX employees on LinkedIn and listening to the podcast
 Having said all that, I want to tell you why you should choose me as your new technical writer (because I have already chosen VTEX).
 
 
-## Why should I be a part of VTEX?
+## Why I should be a part of VTEX
 
 | Reason 1 | Reason 2 | Reason 3 | Reason 4 | Reason 5 | Reason 6 | Reason 7
 --- | --- | --- | --- | --- | --- | ---
 | I'm curious and goal-oriented | I'm a fast and lifelong learner | I'm proactive, organised and punctual | I'm a team player and can also work on my own | I enjoy planning but can also make fast decisions | I'm flexible and adaptable | I'm fearless and challenge driven
 
-## Where do I come from?
+## What is my background
 
 **1**. English teacher with 13 years of experience teaching people of all ages and levels
 
@@ -36,7 +36,7 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **4**. One and a half year working remotely
 
-## What are my soft skills?
+## What are my soft skills
 
 **1**. Ability to turn complicated information into simple information
 
@@ -56,7 +56,7 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 
 
-## What are my hard skills?
+## What are my hard skills
 
 **1**. Basic knowledge of API documentation using JSON and XML
 
@@ -74,7 +74,7 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 
 
-## How am I perfecting myself?
+## How I am perfecting myself
 
 **1**. Currently taking the course Technical Writing: How to write software documentation
 
@@ -88,7 +88,7 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **6**. Next on my list: course on API Technical Writing: REST for writers 
 
-## Not convinced yet?
+## What is VTEX's approach to hiring entry-level employees
 
 ![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.54.55.png)
 ![Geraldo Thomaz 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
