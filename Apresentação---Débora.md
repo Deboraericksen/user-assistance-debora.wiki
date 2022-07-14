@@ -71,9 +71,9 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 ## Como eu tenho me aperfeiçoado
 
-**1**. Curso finalizado de Escrita em linguagem simples (em inglês) - **LinkedIn**
+**1**. Curso finalizado - Escrita em linguagem simples (em inglês) - **LinkedIn**
 
-**2**. Curso finalizado de Documentação de API com JSON e XML (em inglês) - **Udemy**
+**2**. Curso finalizado - Documentação de API com JSON e XML (em inglês) - **Udemy**
 
 **3**. Lendo o livro _The Products is Docs_ de **Christopher Gales**
 
@@ -83,7 +83,7 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 **6**. Curso em andamento - Fundamentos da Programação - **LinkedIn**
 
-**7**. Próximo curso: Documentação de API com REST (em inglês)- **Udemy**
+**7**. Próximo curso - Documentação de API com REST (em inglês)- **Udemy**
 
 
 ## O que a VTEX diz sobre contratar funcionários _entry-level_
