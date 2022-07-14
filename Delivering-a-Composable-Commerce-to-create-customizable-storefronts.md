@@ -44,3 +44,7 @@ Technical documents that may be necessary in the future:
 * How to build a store using a store framework.
 
 * How to use Starter Packs to create stores.
+
+* How to use a component library to build stores.
+
+* How to migrate from Legacy Content Management System (CMS) Portal to FastStore.
