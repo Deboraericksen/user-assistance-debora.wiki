@@ -71,17 +71,17 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 ## Como eu tenho me aperfeiçoado
 
-**1**. Atualmente lendo o livro _The Products is Docs_ de Christopher Gales
+**1**. Curso finalizado de Escrita em linguagem simples (em inglês) - **LinkedIn**
 
-**2**. Atualmente fazendo curso de Redação Técnica: Documentação de software - **Udemy**
+**2**. Curso finalizado de Documentação de API com JSON e XML - **Udemy**
 
-**3**. Atualmente fazendo curso de Design Profissional de UX - **Google Coursera**
+**3**. Atualmente lendo o livro _The Products is Docs_ de Christopher Gales
 
-**4**. Atualmente fazendo curso de Fundamentos da Programação - **LinkedIn**
+**4**. Atualmente fazendo curso de Redação Técnica: Documentação de software - **Udemy**
 
-**5**. Curso finalizado de Escrita em linguagem simples (em inglês) - **LinkedIn**
+**5**. Atualmente fazendo curso de Design Profissional de UX - **Google Coursera**
 
-**6**. Curso finalizado de Documentação de API com JSON e XML - **Udemy**
+**6**. Atualmente fazendo curso de Fundamentos da Programação - **LinkedIn**
 
 **7**. Próximo curso: Documentação de API com REST - **Udemy**
 
