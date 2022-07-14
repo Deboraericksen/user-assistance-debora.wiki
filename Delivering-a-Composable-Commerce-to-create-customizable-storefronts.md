@@ -1,6 +1,6 @@
 # TASK 1
 
-Based on the evolution of IO, VTEX's FastStore is a completely new way to create and deploy customizable storefronts based on Jamstack frameworks like Gatsby and Next.js.
+Based on the evolution of IO, VTEX's FastStore is a new way to create and deploy customizable storefronts based on Jamstack frameworks like Gatsby and Next.js.
 
 Our components allow you to:
 
