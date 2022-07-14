@@ -78,17 +78,17 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **1**. Currently taking the course Technical Writing: How to write software documentation
 
-**2**. Currently taking the course Google UX Design Professional Certificate
+**2**. Currently taking the course **Google** UX Design Professional Certificate
 
-**3**. Currently taking the course Fundamentos da Programação
+**3**. Currently taking the course Fundamentos da Programação - **LinkedIn**
 
 **4**. Currently reading The Product is Docs by Christopher Gales 
 
-**5**. Finished the course Writing in plain language
+**5**. Finished the course Writing in plain language - **LinkedIn**
 
-**6**. Finished the course API Technical Writing: JSON and XML for writers
+**6**. Finished the course API Technical Writing: JSON and XML for writers - **Udemy**
 
-**7**. Next on my list: course on API Technical Writing: REST for writers 
+**7**. Next on my list: course on API Technical Writing: REST for writers - **Udemy**
 
 
 ## What is VTEX's approach to hiring entry-level employees
