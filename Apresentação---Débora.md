@@ -2,7 +2,7 @@
 
 # Eu sou sua nova _Technical Writer_.
 
-## O que eu sei sobre a VTEX?
+## O que eu sei sobre a VTEX
 
 A VTEX é uma plataforma líder em comércio digital com soluções inovadoras para todos os tipos de lojistas. Ela está no mercado há 20 anos e seu crescimento tem sido notável.
 
@@ -14,13 +14,13 @@ Além disso, ao contatar alguns colaboradores da VTEX no LinkedIn e ao ouvir o p
 
 Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como sua nova _technical writer_ (afinal, eu já escolhi a VTEX).
 
-# Por que eu devo fazer parte da VTEX?
+# Porque eu devo fazer parte da VTEX
 
 | Motivo 1 | Motivo 2 | Motivo 3 | Motivo 4 | Motivo 5 | Motivo 6 | Motivo 7
 --- | --- | --- | --- | --- | --- | ---
 | Sou curiosa e gosto de trabalhar com metas | Aprendo rápido e estou sempre aprendendo algo novo | Sou proativa, organizada e pontual | Sei trabalhar em equipe e individualmente | Gosto de planejar, mas também sei tomar decisões rápidas | Sou flexível e adaptável | Sou destemida e movida a desafios
 
-## De onde eu venho?
+## De onde eu venho
 
 **1**. 13 anos de experiência ensinando Inglês para pessoas de todas as idades e diferentes níveis
 
@@ -32,7 +32,7 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 **5**. Um ano e meio de trabalho remoto
 
-## Quais são as minhas _soft skills_?
+## Quais são as minhas _soft skills_
 
 **1**. Habilidade em transformar informação complicada em informação simples
 
@@ -52,7 +52,7 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 
 
-## Quais são as minhas _hard skills_?
+## Quais são as minhas _hard skills_
 
 **1**. Conhecimento básico de documentação de API com JSON e XML
 
@@ -69,21 +69,23 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 **7**. Conhecimento de SCRUM
 
 
-## Como eu tenho me aperfeiçoado?
+## Como eu tenho me aperfeiçoado
 
 **1**. Atualmente lendo o livro _The Products is Docs_ de Christopher Gales
 
-**2**. Atualmente fazendo curso de Redação Técnica: Documentação de software
+**2**. Atualmente fazendo curso de Redação Técnica: Documentação de software - **Udemy**
 
-**3**. Atualmente fazendo curso da Google de Design Profissional de UX
+**3**. Atualmente fazendo curso da **Google** de Design Profissional de UX
 
-**4**. Atualmente fazendo curso de Fundamentos da Programação
+**4**. Atualmente fazendo curso de Fundamentos da Programação - **LinkedIn**
 
-**5**. Curso finalizado de Documentação de API com JSON e XML
+**5**. Curso finalizado de Documentação de API com JSON e XML - **Udemy**
 
-**6**. Próximo curso: Documentação de API com REST
+**6**. Próximo curso: Documentação de API com REST - **Udemy**
 
-## Ainda não estão convencidos?
+** ** Curso finalizado: _Writing in plain language_ - **LinkedIn**
+
+## O que a VTEX diz sobre contratar funcionários _entry-level_
 
 ![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.54.55.png)
 
