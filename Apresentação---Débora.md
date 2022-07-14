@@ -75,7 +75,7 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 **2**. Curso finalizado de Documentação de API com JSON e XML - **Udemy**
 
-**3**. Atualmente lendo o livro _The Products is Docs_ de Christopher Gales
+**3**. Atualmente lendo o livro _The Products is Docs_ de **Christopher Gales**
 
 **4**. Atualmente fazendo curso de Redação Técnica: Documentação de software - **Udemy**
 
