@@ -18,7 +18,7 @@ Our components allow you to:
 
 * Build stores with **simple and high-performing components** from a library similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page) and use these components as a skeleton to create **more complex and custom ones**.
 
-* Build custom and fast stores more easily and quickly following **Starter Packs** - store templates of specific industries.
+* Build custom and fast stores more easily and quickly using **Starter Packs** - store templates of specific industries.
 
 * Monitor each **deployment's impact** on the store via GitHub.
 
