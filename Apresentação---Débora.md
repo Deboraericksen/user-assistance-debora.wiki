@@ -75,15 +75,16 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 **2**. Atualmente fazendo curso de Redação Técnica: Documentação de software - **Udemy**
 
-**3**. Atualmente fazendo curso da **Google** de Design Profissional de UX
+**3**. Atualmente fazendo curso de Design Profissional de UX - **Google Coursera**
 
 **4**. Atualmente fazendo curso de Fundamentos da Programação - **LinkedIn**
 
-**5**. Curso finalizado de Documentação de API com JSON e XML - **Udemy**
+**5**. Curso finalizado de Escrita em linguagem simples (em inglês) - **LinkedIn**
 
-**6**. Próximo curso: Documentação de API com REST - **Udemy**
+**6**. Curso finalizado de Documentação de API com JSON e XML - **Udemy**
 
-** ** Curso finalizado: _Writing in plain language_ - **LinkedIn**
+**7**. Próximo curso: Documentação de API com REST - **Udemy**
+
 
 ## O que a VTEX diz sobre contratar funcionários _entry-level_
 
