@@ -1,14 +1,14 @@
 # TASK 1
 
-Based on the evolution of VTEX IO, VTEX's FastStore is a new way to create and deploy customizable storefronts based on Jamstack frameworks like Gatsby and Next.js.
+Based on the evolution of VTEX IO, VTEX's FastStore is a new way to create and deploy customizable storefronts set upon Jamstack frameworks like Gatsby and Next.js.
 
 Our components allow you to:
 
-* Build your sites using **customizable front-end components** delivered by VTEX and a library of plugins provided by the open-source community.
+* Build your sites using VTEX's **customizable front-end components** and a library of open-source plugins.
 
-* Bring your Content Delivery Network (CDN), Content Management System (CMS) and more to **build sites with best-of-breed technologies**. 
+* Bring your Content Delivery Network (CDN), Content Management System (CMS), and more to **build sites with best-of-breed technologies**. 
 
-* Build **high-quality storefronts**.
+* Build **quality-by-design storefronts**.
 
 * **Choose the framework** that best fits your needs and skills.
 
@@ -16,7 +16,7 @@ Our components allow you to:
 
 * Use **different styling options**.
 
-* Build stores with **simple and powerful components** from a library similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page) and use these components as a skeleton to create **more complex and custom ones**.
+* Build stores with **simple and high-performing components** from a library similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page) and use these components as a skeleton to create **more complex and custom ones**.
 
 * Build custom and fast stores more easily and quickly following **Starter Packs** - store templates of specific industries.
 
