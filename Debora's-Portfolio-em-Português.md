@@ -5,9 +5,13 @@
 ## O que eu sei sobre a VTEX?
 
 A VTEX é uma plataforma líder em comércio digital com soluções inovadoras para todos os tipos de lojistas. Ela está no mercado há 20 anos e seu crescimento tem sido notável.
+
 Ela investe em seus funcionários e acredita no poder da educação. Um exemplo disso é o apoio a uma iniciativa chamada _Black Tech Writers_. Apenas ao assistir o vídeo da aula inaugural, eu aprendi tanta coisa que imagino o quanto teria aprendido se tivesse, de fato, feito o curso.
+
 Ao assistir vídeos sobre a VTEX e ouvir o podcast _Beyond Predictable_, eu pude entender mais sobre a empresa, o que me fez querer ser parte dela.
+
 Além disso, ao contatar alguns colaboradores da VTEX no LinkedIn e ao ouvir o podcast _The Manuscript_, eu tive uma ideia mais ampla de como é trabalhar na empresa. Todas as pessoas com quem eu conversei, mesmo os ex-funcionários, me contaram sobre como amam trabalhar na VTEX e como o aprendizado faz parte da rotina diária.
+
 Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como sua nova _technical writer_ (afinal, eu já escolhi a VTEX).
 
 # Por que eu devo fazer parte da VTEX?
