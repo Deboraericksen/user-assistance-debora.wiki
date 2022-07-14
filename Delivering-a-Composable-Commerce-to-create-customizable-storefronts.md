@@ -4,7 +4,7 @@ Evolving from the VTEX IO development platform, FastStore is a new way to create
 
 Our components allow you to:
 
-* Build your sites using VTEX's **customizable front-end components** and a library of open-source plugins.
+* Build your sites using VTEX's **customizable front-end components** and a library of **open-source plugins**.
 
 * Bring your Content Delivery Network (CDN), Content Management System (CMS), and more to **build sites with best-of-breed technologies**. 
 
