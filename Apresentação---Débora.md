@@ -75,13 +75,13 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 **2**. Curso finalizado de Documentação de API com JSON e XML (em inglês) - **Udemy**
 
-**3**. Atualmente lendo o livro _The Products is Docs_ de **Christopher Gales**
+**3**. Lendo o livro _The Products is Docs_ de **Christopher Gales**
 
-**4**. Atualmente fazendo curso de Redação Técnica: Documentação de software - **Udemy**
+**4**. Curso em andamento - Redação Técnica: Documentação de software - **Udemy**
 
-**5**. Atualmente fazendo curso de Design Profissional de UX (em inglês) - **Google Coursera**
+**5**. Curso em andamento - Design Profissional de UX (em inglês) - **Google Coursera**
 
-**6**. Atualmente fazendo curso de Fundamentos da Programação - **LinkedIn**
+**6**. Curso em andamento - Fundamentos da Programação - **LinkedIn**
 
 **7**. Próximo curso: Documentação de API com REST (em inglês)- **Udemy**
 
