@@ -18,7 +18,7 @@ Our components allow you to:
 
 * Have access to a **component library** similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page) to **build stores with simple and powerful components**.
 
-* Use the **basic components as a skeleton** for more complex and custom ones.
+* Use the library's **basic components as a skeleton** to create more complex and custom components.
 
 * Have access to **Starter Packs** - store templates of specific industries - to create custom and fast stores more easily and quickly.
 
