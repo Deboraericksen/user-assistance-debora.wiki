@@ -84,9 +84,12 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **4**. Currently reading The Product is Docs by Christopher Gales 
 
-**5**. Finished the course API Technical Writing: JSON and XML for writers
+**5**. Finished the course Writing in plain language
 
-**6**. Next on my list: course on API Technical Writing: REST for writers 
+**6**. Finished the course API Technical Writing: JSON and XML for writers
+
+**7**. Next on my list: course on API Technical Writing: REST for writers 
+
 
 ## What is VTEX's approach to hiring entry-level employees
 
