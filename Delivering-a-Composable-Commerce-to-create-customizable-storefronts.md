@@ -30,7 +30,6 @@ Our components allow you to:
 
 * Track the **history of changes** and help diagnose when and why regressions occurred.
 
-_And much more!_
 
 With all these technologies and tools, you can create fast stores that achieve a Lighthouse score over 90 and pass Core Web Vitals. This leads to an improvement in the store's Search Engine Optimization (SEO) score, conversion rate and navigation experience. It also makes it much harder for code changes to break critical user flows.
 
