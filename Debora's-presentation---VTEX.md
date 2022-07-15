@@ -78,11 +78,11 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **1**. Currently taking the course Technical Writing: How to write software documentation
 
-**2**. Currently taking the course **Google** UX Design Professional Certificate
+**2**. Currently taking the course UX Design Professional Certificate - **Google Coursera** 
 
 **3**. Currently taking the course Fundamentos da Programação - **LinkedIn**
 
-**4**. Currently reading The Product is Docs by Christopher Gales 
+**4**. Currently reading The Product is Docs by **Christopher Gales **
 
 **5**. Finished the course Writing in plain language - **LinkedIn**
 
