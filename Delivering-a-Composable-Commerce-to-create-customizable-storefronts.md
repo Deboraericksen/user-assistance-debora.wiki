@@ -8,7 +8,7 @@ Our components allow you to:
 
 * Bring your Content Delivery Network (CDN), Content Management System (CMS), and more to **build sites with best-of-breed technologies**. 
 
-* Build **quality-by-design storefronts**.
+* Build **simple, high-performing and quality-by-design storefronts** with the use of a library similar to [storefront-ui](https://docs.storefrontui.io/?path=/story/welcome--page) and use these components as a skeleton to create **more complex and custom ones**.
 
 * **Choose the framework** that best fits your needs and skills.
 
