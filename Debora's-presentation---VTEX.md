@@ -82,7 +82,7 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **3**. Currently taking the course Fundamentos da Programação - **LinkedIn**
 
-**4**. Currently reading The Product is Docs by **Christopher Gales **
+**4**. Currently reading The Product is Docs by **Christopher Gales**
 
 **5**. Finished the course Writing in plain language - **LinkedIn**
 
