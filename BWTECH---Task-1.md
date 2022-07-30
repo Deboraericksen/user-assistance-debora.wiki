@@ -16,10 +16,14 @@ Detailed reports allow for the investigation of a scenario for analysis and trou
 
 Reports are built on the **New Report** page and are divided into 5 steps:
 
-**1 - Network elements:** here, choose the service, technology, vendor and, finally, the network elements. All network elements for which CDRs are collected will be available. One report with all the selected elements will be created. 
+**1 - Network elements:** choose the service, technology, vendor and, finally, the network elements. All network elements for which CDRs are collected will be available. A single report with all the selected elements will be created. 
 
-**2 - Time options**: define the period in which the CDR data will be checked. The option "Recurring Period" sets the period of data according to the execution of the report, while "Fixed Period" allows for indicating exactly the start and end time of the desired period.
+**2 - Time options**: define the period in which the CDR data will be verified. The option "Recurring Period" sets the period of data according to the execution of the report, while "Fixed Period" allows for indicating exactly the start and end time of the desired period.
  
 Use the advanced options to select time intervals within the defined period. The report will only return CDR data generated within the defined time intervals, without grouping each one of them. 
 
+**3 - Field filtering:** this step is optional, but essential to defining a scenario  of interest. You can choose one or more CDR fields and use them to apply filters to the report. The result will only show the CDRs that correspond to all filters (the filters' combination is made by the AND operator). 
 
+**4 - Field selection:** it is necessary to indicate which fields will be shown as the report's columns. The detailed reports are generated without KPIs, since any selected KPI will be computed grouping the CDRs based on the selected fields. 
+
+**5 - Report setup:** define the sharing settings (Visibility), the name of the report and the maximum number of rows. 
