@@ -1,5 +1,5 @@
 # NetCDR - User Guide
-### Version: 2/2022
+Version: 2/2022
 
 
 ## ABOUT
@@ -12,6 +12,14 @@ NetCDR is also compatible with BI generic tools. Through this solution, it is po
 
 ### Detailed report
 
+Detailed reports allow for the investigation of a scenario for analysis and troubleshooting.
 
+Reports are built on the **New Report** page and are divided into 5 steps:
+
+**1 - Network elements:** here, choose the service, technology, vendor and, finally, the network elements. All network elements for which CDRs are collected will be available. One report with all the selected elements will be created. 
+
+**2 - Time options**: define the period in which the CDR data will be checked. The option "Recurring Period" sets the period of data according to the execution of the report, while "Fixed Period" allows for indicating exactly the start and end time of the desired period.
  
+Use the advanced options to select time intervals within the defined period. The report will only return CDR data generated within the defined time intervals, without grouping each one of them. 
+
 
