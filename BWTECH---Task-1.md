@@ -1,4 +1,4 @@
-# Bwtech
+# Bwtech![Bwtech](https://github.com/Deboraericksen/user-assistance-debora#:~:text=20%20days%20ago-,company_logo.jpeg,-Add%20files%20via)
 
 ## About Us
 
