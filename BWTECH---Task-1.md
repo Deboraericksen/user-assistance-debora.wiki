@@ -5,7 +5,7 @@
 
 Bwtech is an innovative provider of end-to-end (E2E) performance optimization solutions for Fixed and Mobile Operator Managed Service Providers, as well as Telecom Regulators, Mobile Virtual Network Enabler and Mobile Virtual Network Operator (MVNE/Os).
 
-More than 20 Communication Providers in 15 different countries trust Bwtech solutions for mission critical activities, such as real-time Network Monitoring, Network Quality Reporting, Network Operations Center (NOC), Security Operations Center (SOC), Capacity Planning and E2E Network Optimization. 
+**More than 20 Communication Providers in 15 different countries trust Bwtech's solutions for mission critical activities**, such as real-time Network Monitoring, Network Quality Reporting, Network Operations Center (NOC), Security Operations Center (SOC), Capacity Planning and E2E Network Optimization. 
 
 ## Our solution
 
