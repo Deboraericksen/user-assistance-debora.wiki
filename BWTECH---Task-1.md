@@ -1,6 +1,6 @@
-# Bwtech 
 
-![](https://github.com/Deboraericksen/user-assistance-debora#:~:text=20%20days%20ago-,company_logo.jpeg,-Add%20files%20via)
+
+![Bwtech](https://github.com/Deboraericksen/user-assistance-debora#:~:text=20%20days%20ago-,company_logo.jpeg,-Add%20files%20via)
 ## About Us
 
 Bwtech is an innovative provider of end-to-end (E2E) performance optimization solutions for Fixed and Mobile Operator Managed Service Providers, as well as Telecom Regulators, Mobile Virtual Network Enabler and Mobile Virtual Network Operator (MVNE/Os).
