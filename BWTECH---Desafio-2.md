@@ -2,6 +2,18 @@
 
 Este artigo explica como criar um gráfico de colunas em uma planilha do Microsoft Excel. As instruções abrangem Excel 2019, 2016, 2013, 2010; Excel para Microsoft 365 e Excel para Mac.
 
+## O que é um gráfico de colunas?
+
+O gráfico de colunas é um dos modelos de gráficos mais utilizados pelos usuários de Excel por ser de fácil leitura e compreensão. Nesse tipo de gráfico, as categorias são organizadas ao longo do eixo horizontal e os valores, ao longo do eixo vertical.
+
+## Para quem é esse tutorial?
+
+Esse passo-a-passo é para pessoas com conhecimento básico de Excel.
+
+## O que você aprenderá?
+
+Ao final desse tutorial, você terá aprendido a criar um gráfico de colunas simples no Excel para mostrar alterações de dados durante um período ou para ilustrar a comparação entre itens.
+
 ## Insira os dados em uma planilha no Excel
 
 1. Insira os dados necessários para a criação do gráfico em uma planilha no Excel. Certifique-se de criar uma coluna para cada categoria. 
