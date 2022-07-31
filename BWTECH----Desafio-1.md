@@ -15,7 +15,8 @@ This single-user interface, cloud-based, multi-vendor and multi-technology platf
 
 **All data sources correlated**
 
-NetChart provides advanced network analytics and the correlation of various network data sources, such as counters, parameters, inventory, alarms, CDRs, traces and drive tests with each other.
+NetChart provides advanced network analytics and the correlation of various network data sources.
+Performance Management (PM), Configuration Management (CM) and Fault Management (FM) data can be combined in the same dashboard to detect and quickly solve network issues. KPIs, Configuration Data, geolocated Call Traces, logical and physical alarms, Drive Test and CDRs can all be shown within the same map.
 
 **Truly End to End**
 
