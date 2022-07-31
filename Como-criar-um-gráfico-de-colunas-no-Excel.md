@@ -77,3 +77,11 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 4. Altere a cor e largura para dar mais destaque à linha do eixo horizontal.
 
 ![Foto 9](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.15.43.png)
+
+## Mova o gráfico para uma folha separada
+
+1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
+2. Selecione a opção **Formatar**.
+3. Selecione a opção **Mover gráfico** no lado direito do topo da página.
+4. Escreva o nome da folha na caixa de diálogo **Nova folha**.
+5. Clique em **OK** para mover o gráfico para uma nova folha.
