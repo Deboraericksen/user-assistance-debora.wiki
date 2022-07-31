@@ -24,7 +24,7 @@ NetChart gives our customers the possibility of having one view of their entire 
 **Extreme flexibility and efficiency**
 
 NetChart has been designed to be customized by our customers so they can easily create powerful and good looking dashboards and reports without the need for programming skills.
-Also, the unification of multiple legacy platforms allows a significant simplification of the work, improving the efficiency and productivity of engineering teams, while reducing costs. 
+Also, the unification of multiple legacy platforms makes the work significantly simple, improving the efficiency and productivity of engineering teams, while reducing costs. 
 
 ## Our team & values
 
