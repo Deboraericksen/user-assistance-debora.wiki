@@ -29,3 +29,5 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 4. Selecione a opção **Mudar as cores** para ver uma lista de opção de cores.
 5. Clique uma vez sobre uma coluna do gráfico para mudar a cor de todas as colunas.
 6. Clique duas vezes sobre uma das colunas para mudar a cor somente da coluna selecionada.
+7. Altere a cor da(s) coluna(s) na guia de formatação que aparecerá do lado direito da tela. 
+
