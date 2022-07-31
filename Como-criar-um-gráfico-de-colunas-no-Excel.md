@@ -46,6 +46,15 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 ## Altere a cor do texto do gráfico
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
-2. Selecione **Opções de texto* na guia de formatação que aparecerá do lado direito da tela. 
+2. Selecione **Opções de texto** na guia de formatação que aparecerá do lado direito da tela. 
 3. Clique na opção **Cor** para alterar a cor do texto. 
-4. Altere apenas o texto do título clicando em **Opções de Título**.
+4. Altere somente a cor e estilo do título clicando em **Opções de Título**.
+5. Também é possível fazer essas alterações, selecionando o texto e clicando no botão **Página Inicial**. 
+
+![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2016.15.29.png)
+
+## Altere o tipo e tamanho da fonte do texto
+
+1. Clique em **Página Inicial**.
+2. Selecione o texto que deseja alterar.
+3. Altere a fonte e o tamanho do texto.
