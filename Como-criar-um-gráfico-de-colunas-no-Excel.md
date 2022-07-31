@@ -1,0 +1,1 @@
+Excel do Microsoft 365 para Mac, Excel 2021 para Mac, Excel 2019 para Mac, Excel 2016 para Mac.
