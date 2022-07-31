@@ -1,24 +1,8 @@
-![VTEX](https://github.com/Deboraericksen/user-assistance-debora/blob/main/vtex.png)
-
+![tech writing](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Technical-Writing-Build-a-7-Figure-Career.png)
 
 # I am your new Technical Writer
 
-
-##  What I know about VTEX
-
-
-VTEX is a leading digital commerce platform with innovative solutions to provide to all kinds of merchants. It has been in the market for over 20 years and has only grown since then.
-
-It invests in its employees and believes in the power of education. One example of this that came to my knowledge is the support to an initiative called Black Tech Writers. Just by watching the video of the introductory class, I could learn so much about the TW job that I wonder how much I would have learned if I had actually taken the course. 
-
-By watching videos about VTEX and listening to the podcast Beyond Predictable, I could understand more about the company, which made me want to be a part of it.
-
-Also, by reaching out to VTEX employees on LinkedIn and listening to the podcast The Manuscript, I have had a broader idea of what it is like to work in the company. All the people I have talked to, even former employees, have told me how they enjoy working at VTEX and how learning is a part of their daily routine. 
-
-Having said all that, I want to tell you why you should choose me as your new technical writer (because I have already chosen VTEX).
-
-
-## Why I should be a part of VTEX
+## Why I should be your new _Technical Writer_
 
 | Reason 1 | Reason 2 | Reason 3 | Reason 4 | Reason 5 | Reason 6 | Reason 7
 --- | --- | --- | --- | --- | --- | ---
@@ -32,11 +16,11 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **2**. Graduated and specialised in English teaching from UFMG
 
-**3**. Been working as interpreter and translator EN-PT
+**3**. Been working as an interpreter and translator EN-PT
 
 **4**. One and a half year working remotely
 
-## What are my soft skills
+## My soft skills
 
 **1**. Ability to turn complicated information into simple information
 
@@ -56,7 +40,7 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 
 
-## What are my hard skills
+## My hard skills
 
 **1**. Basic knowledge of API documentation using JSON and XML
 
@@ -86,34 +70,22 @@ Having said all that, I want to tell you why you should choose me as your new te
 
 **5**. Finished the course Writing in plain language - **LinkedIn**
 
+**6**. Finished the course Technical Writing: Quick start guides - **LinkedIn**
+
 **6**. Finished the course API Technical Writing: JSON and XML for writers - **Udemy**
 
 **7**. Next on my list: course on API Technical Writing: REST for writers - **Udemy**
 
 
-## What is VTEX's approach to hiring entry-level employees
-
-![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.54.55.png)
-![Geraldo Thomaz 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
-
-According to Geraldo Thomaz, in [this video](https://www.youtube.com/watch?v=NqTIzuOn5s8), **the most challenging part** of starting and keeping a software company is **acquiring talent**. 
-
-However, he points out that VTEX will not complain about that. On the contrary, they will **produce, train, empower and stimulate the pool of talent needed** to be the company they envision.
-
-***
+** How I stand out 
 
 Throughout the last years, **I've been learning about various topics and acquiring new skills** - from Brazilian Sign Language, embroidery and gardening to investment and healthy eating. **It is this obsession to learn about anything that I bring to this job.**
 
-So, although I may not have all the hard skills yet, I'm sure **I am this talented person that VTEX should invest in**. I can assure you that my curiosity and eagerness to learn will guide me through the completion of this new and exciting task.
+So, although I may not have all the hard skills yet, I'm sure my curiosity and eagerness to learn will guide me through the completion of this new and exciting task.
 
 
-![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
-![Gabrielle Nunes 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.20.png)
+##  Come on! 
 
-Yes, Gabrielle, you're right! **All we need is (love and) desire!**
-
-##  Come on, VTEX! 
-
-**Pick me! I'm ready for you!**
+**Pick me! I'm ready to apply all my talent to help the company grow!**
 
 ![Pick me](https://github.com/Deboraericksen/user-assistance-debora/blob/main/WhatsApp%20Image%202022-07-10%20at%2016.15.01.jpeg)
