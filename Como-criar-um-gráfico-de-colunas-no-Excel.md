@@ -4,3 +4,4 @@ Este artigo explica como criar um gráfico de colunas em uma planilha do Microso
 
 * Em sua planilha, insira os dados necessários para a criação do gráfico. Certifique-se de criar uma coluna para cada categoria. 
 
+![foto 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.01.07.png)
