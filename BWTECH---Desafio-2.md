@@ -31,27 +31,26 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 
 ## Altere a cor das colunas
 
-1. Selecione a opção **Mudar as cores** para ver uma lista de opção de cores.
-2. Clique uma vez sobre uma coluna do gráfico para mudar a cor de todas as colunas.
-3. Clique duas vezes sobre uma das colunas para mudar a cor somente da coluna selecionada.
-4. Altere a cor da(s) coluna(s) na guia de formatação que aparecerá do lado direito da tela. 
+1. Clique uma vez sobre uma coluna do gráfico para mudar a cor de todas as colunas.
+2. Clique duas vezes sobre uma das colunas para mudar a cor somente da coluna selecionada.
+3. Altere a cor da(s) coluna(s) na guia de formatação que aparecerá do lado direito da tela. 
 
 ![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.42.13.png)
 
 ## Altere a cor de fundo do gráfico
 
-1. Clique uma vez sobre o gráfico para selecioná-lo.
+1. Clique duas vezes sobre o gráfico para selecioná-lo.
 2. Altere a cor de fundo do gráfico, selecionando a opção **Cor**, na guia de formatação que aparecerá do lado direito da tela. 
 
 ![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.49.42.png)
 
-## Altere a cor do texto do gráfico
+## Altere a cor e estilo do texto do gráfico
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
 2. Selecione **Opções de texto** na guia de formatação que aparecerá do lado direito da tela. 
-3. Clique na opção **Cor** para alterar a cor do texto. 
-4. Altere somente a cor e estilo do título clicando em **Opções de Título**.
-5. Também é possível fazer essas alterações, selecionando o texto e clicando no botão **Início**. 
+3. Clique na opção **Cor** para alterar todos os textos igualmente.
+4. Altere apenas os textos desejados selecionando-os de forma individual e clique nas configurações que deseja alterar.
+4. Também é possível fazer essas alterações, selecionando o texto e clicando no botão **Início**. 
 
 ![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2016.15.29.png)
 
@@ -68,15 +67,15 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
 2. Selecione **Adicionar elemento gráfico** abaixo da opção **Início** para abrir um menu suspenso.
 3. Selecione **Linhas de grade** e, em seguida, **Horizontal Principal**. 
-4. Selecione as linhas de grade e clique na opção **Cor** na guia de formatação que aparecerá do lado direito da tela para alterar a cor.  
+4. Clique sobre as linhas de grade e selecione a opção **Cor** na guia de formatação que aparecerá do lado direito da tela para alterar a cor.  
 ![Foto 8](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.07.45.png)
 
 ## Formate a linha do eixo horizontal
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
 2. Selecione a opção **Formatar**.
-3. Selecione a opção **Eixo horizontal (categoria)**.
-4. Altere a cor e largura para dar mais destaque à linha do eixo horizontal.
+3. Selecione a opção **Eixo horizontal (categoria)** abaixo do botão **Início**.
+4. Altere a cor e largura dentro da opção **Linha** para dar mais destaque à linha do eixo horizontal.
 
 ![Foto 9](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.15.43.png)
 
