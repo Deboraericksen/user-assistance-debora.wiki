@@ -59,13 +59,13 @@
 
 **1**. Curso finalizado - Escrita em linguagem simples (em inglês) - **LinkedIn**
 
-**2**. Curso finalizado - Documentação Técnica: Guia inicial rápido - **LinkedIn**
+**2**. Curso finalizado - Documentação Técnica: Guia inicial rápido (em inglês) - **LinkedIn**
 
 **2**. Curso finalizado - Documentação de API com JSON e XML (em inglês) - **Udemy**
 
 **3**. Lendo o livro _The Products is Docs_ de **Christopher Gales**
 
-**4**. Curso em andamento - Redação Técnica: Documentação de software - **Udemy**
+**4**. Curso em andamento - Redação Técnica: Documentação de software (em inglês) - **Udemy**
 
 **5**. Curso em andamento - Design Profissional de UX (em inglês) - **Google Coursera**
 
