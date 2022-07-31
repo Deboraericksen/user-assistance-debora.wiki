@@ -20,3 +20,12 @@ No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respec
 Para criar um título em duas linhas separadas, pressione **Enter** antes da palavra que irá para a segunda linha. 
 
 ![Foto 3](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.25.54.png)
+
+## Altere o estilo do gráfico
+
+1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
+2. Observe que no topo da tela, aparecem novas guias de Ferramentas para formatação do gráfico.
+3. Selecione a opção **Design** para alterar o design do gráfico.
+4. Selecione a opção **Mudar as cores** para ver uma lista de opção de cores.
+5. Clique uma vez sobre uma coluna do gráfico para mudar a cor de todas as colunas.
+6. Clique duas vezes sobre uma das colunas para mudar a cor somente da coluna selecionada.
