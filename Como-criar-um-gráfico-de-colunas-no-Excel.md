@@ -12,7 +12,7 @@ No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respec
 
 2. Destaque os dados que deseja inserir no gráfico.
 3. Selecione **Inserir**.
-4. No grupo **Gráficos**, selecione o tipo de gráfico de sua preferência. Caso esteja em dúvida, selecione a opção **Gráficos Recomendados** para ver uma lista de sugestões. 
+4. Selecione o tipo de gráfico no grupo **Gráficos**. Caso esteja em dúvida, selecione a opção **Gráficos Recomendados** para ver uma lista de sugestões. 
 
 ![Foto 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.08.47.png)
 
@@ -59,7 +59,7 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 
 1. Clique em **Início**.
 2. Selecione o texto que deseja alterar.
-3. Altere a fonte e o tamanho do texto.
+3. Altere a fonte e o tamanho do texto nas caixas de diálogo correspondentes.
 
 ![Foto 7](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2016.26.45.png)
 
@@ -67,7 +67,7 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
 2. Selecione **Adicionar elemento gráfico** abaixo da opção **Início** para abrir um menu suspenso.
-3. Selecione **Gridlines** e, em seguida, **Horizontal Principal**. 
+3. Selecione **Linhas de grade** e, em seguida, **Horizontal Principal**. 
 4. Selecione as linhas de grade e clique na opção **Cor** na guia de formatação que aparecerá do lado direito da tela para alterar a cor.  
 ![Foto 8](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.07.45.png)
 
