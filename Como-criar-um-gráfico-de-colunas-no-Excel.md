@@ -85,3 +85,5 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 3. Selecione a opção **Mover gráfico** no lado direito do topo da página.
 4. Escreva o nome da folha na caixa de diálogo **Nova folha**.
 5. Clique em **OK** para mover o gráfico para uma nova folha.
+
+![Foto 10](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.45.10.png)
