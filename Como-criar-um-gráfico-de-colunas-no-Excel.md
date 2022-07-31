@@ -4,7 +4,7 @@ Este artigo explica como criar um gráfico de colunas em uma planilha do Microso
 
 ## Insira os dados em uma planilha no Excel
 
-1. Em sua planilha, insira os dados necessários para a criação do gráfico. Certifique-se de criar uma coluna para cada categoria. 
+1. Insira os dados necessários para a criação do gráfico em uma planilha no Excel. Certifique-se de criar uma coluna para cada categoria. 
 
 No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respectivas notas em uma avaliação escolar.
 
