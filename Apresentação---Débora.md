@@ -1,3 +1,4 @@
+![tech writing](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Technical-Writing-Build-a-7-Figure-Career.png)
 
 # Porque eu devo ser sua nova _Technical Writer_
 
