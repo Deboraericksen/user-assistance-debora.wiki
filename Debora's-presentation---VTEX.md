@@ -77,7 +77,7 @@
 **7**. Next on my list: course on API Technical Writing: REST for writers - **Udemy**
 
 
-** How I stand out 
+## How I stand out 
 
 Throughout the last years, **I've been learning about various topics and acquiring new skills** - from Brazilian Sign Language, embroidery and gardening to investment and healthy eating. **It is this obsession to learn about anything that I bring to this job.**
 
