@@ -1,6 +1,6 @@
-Este artigo explica como criar um gráfico de colunas em uma planilha do Microsoft Excel. As instruções abrangem Excel 2019, 2016, 2013, 2010; Excel para Microsoft 365 e Excel para Mac.
-
 # Como criar um gráfico básico de colunas no Excel
+
+Este artigo explica como criar um gráfico de colunas em uma planilha do Microsoft Excel. As instruções abrangem Excel 2019, 2016, 2013, 2010; Excel para Microsoft 365 e Excel para Mac.
 
 ## Insira os dados em uma planilha no Excel
 
