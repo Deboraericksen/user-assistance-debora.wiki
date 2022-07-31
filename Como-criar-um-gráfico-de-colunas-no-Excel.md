@@ -4,4 +4,12 @@ Este artigo explica como criar um gráfico de colunas em uma planilha do Microso
 
 * Em sua planilha, insira os dados necessários para a criação do gráfico. Certifique-se de criar uma coluna para cada categoria. 
 
+No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respectivas notas em uma avaliação escolar.
+
 ![foto 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.01.07.png)
+
+1. Destaque os dados que deseja inserir no gráfico.
+2. Selecione **Inserir**.
+3. No grupo **Gráficos**, selecione o tipo de gráfico de sua preferência. Caso esteja em dúvida, selecione a opção **Gráficos Recomendados** para ver uma lista de sugestões. 
+
+
