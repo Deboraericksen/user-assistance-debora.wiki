@@ -58,3 +58,6 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 1. Clique em **Página Inicial**.
 2. Selecione o texto que deseja alterar.
 3. Altere a fonte e o tamanho do texto.
+
+![Foto 7](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2016.26.45.png)
+
