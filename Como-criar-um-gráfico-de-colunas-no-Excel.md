@@ -18,3 +18,4 @@ No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respec
 
 1. Clique duas vezes sobre o título do gráfico e escreva o novo título. 
 Para criar um título em duas linhas separadas, pressione **Enter** antes da palavra que irá para a segunda linha. 
+
