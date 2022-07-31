@@ -8,7 +8,10 @@ O gráfico de colunas é um dos modelos de gráficos mais utilizados pelos usuá
 
 ## Para quem é esse tutorial?
 
-Esse passo-a-passo é para pessoas com conhecimento básico de Excel.
+Esse passo-a-passo é para pessoas com conhecimento básico de Excel que desejam criar gráficos para exibir informações como:
+* Resultado de vendas por categorias específicas (por vendedor, por produto, por local, por tempo, etc.)
+* Evolução das notas de uma turma (ao longo de um mês, de uma etapa, do ano, etc.)
+* Controle de peso de uma ou mais pessoas durante um período. 
 
 ## O que você aprenderá?
 
