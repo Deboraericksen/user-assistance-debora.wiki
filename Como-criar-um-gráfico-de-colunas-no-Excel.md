@@ -14,3 +14,7 @@ No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respec
 
 ![Foto 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.08.47.png)
 
+## Substitua o título do gráfico
+
+1. Clique duas vezes sobre o título do gráfico e escreva o novo título. 
+Para criar um título em duas linhas separadas, pressione **Enter** antes da palavra que irá para a segunda linha. 
