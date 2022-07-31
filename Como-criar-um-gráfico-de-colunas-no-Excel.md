@@ -12,4 +12,5 @@ No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respec
 2. Selecione **Inserir**.
 3. No grupo **Gráficos**, selecione o tipo de gráfico de sua preferência. Caso esteja em dúvida, selecione a opção **Gráficos Recomendados** para ver uma lista de sugestões. 
 
+![Foto 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.08.47.png)
 
