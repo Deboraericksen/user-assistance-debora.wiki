@@ -75,3 +75,5 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 2. Selecione a opção **Formatar**.
 3. Selecione a opção **Eixo horizontal (categoria)**.
 4. Altere a cor e largura para dar mais destaque à linha do eixo horizontal.
+
+![Foto 9](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.15.43.png)
