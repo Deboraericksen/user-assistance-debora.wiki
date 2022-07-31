@@ -41,3 +41,4 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 1. Clique uma vez sobre o gráfico para selecioná-lo.
 2. Altere a cor de fundo do gráfico, selecionando a opção **Cor**, na guia de formatação que aparecerá do lado direito da tela. 
 
+![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.49.42.png)
