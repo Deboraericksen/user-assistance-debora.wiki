@@ -1,20 +1,6 @@
 ![VTEX](https://github.com/Deboraericksen/user-assistance-debora/blob/main/vtex.png)
 
-# Eu sou sua nova _Technical Writer_.
-
-## O que eu sei sobre a VTEX
-
-A VTEX é uma plataforma líder em comércio digital com soluções inovadoras para todos os tipos de lojistas. Ela está no mercado há 20 anos e seu crescimento tem sido notável.
-
-Ela investe em seus funcionários e acredita no poder da educação. Um exemplo disso é o apoio a uma iniciativa chamada _Black Tech Writers_. Apenas ao assistir o vídeo da aula inaugural, eu aprendi tanta coisa que imagino o quanto teria aprendido se tivesse, de fato, feito o curso.
-
-Ao assistir vídeos sobre a VTEX e ouvir o podcast _Beyond Predictable_, eu pude entender mais sobre a empresa - o que me fez querer ser parte dela.
-
-Além disso, ao contatar alguns colaboradores da VTEX no LinkedIn e ao ouvir o podcast _The Manuscript_, eu tive uma ideia mais ampla de como é trabalhar na empresa. Todas as pessoas com quem eu conversei, mesmo os ex-funcionários, me contaram sobre como amam trabalhar na VTEX e como o aprendizado faz parte da rotina diária.
-
-Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como sua nova _technical writer_ (afinal, eu já escolhi a VTEX).
-
-# Porque eu devo fazer parte da VTEX
+# Porque eu devo ser sua nova _Technical Writer_
 
 | Motivo 1 | Motivo 2 | Motivo 3 | Motivo 4 | Motivo 5 | Motivo 6 | Motivo 7
 --- | --- | --- | --- | --- | --- | ---
@@ -73,6 +59,8 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 **1**. Curso finalizado - Escrita em linguagem simples (em inglês) - **LinkedIn**
 
+**2**. Curso finalizado - Documentação Técnica: Guia inicial rápido - **LinkedIn**
+
 **2**. Curso finalizado - Documentação de API com JSON e XML (em inglês) - **Udemy**
 
 **3**. Lendo o livro _The Products is Docs_ de **Christopher Gales**
@@ -81,36 +69,20 @@ Tendo dito tudo isso, eu quero falar sobre porque vocês devem me escolher como 
 
 **5**. Curso em andamento - Design Profissional de UX (em inglês) - **Google Coursera**
 
-**6**. Curso em andamento - Fundamentos da Programação - **LinkedIn**
+**6**. Curso em andamento - Fundamentos de Programação - **LinkedIn**
 
 **7**. Próximo curso - Documentação de API com REST (em inglês)- **Udemy**
 
 
-## O que a VTEX diz sobre contratar funcionários _entry-level_
-
-![Geraldo Thomaz 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.54.55.png)
-
-![Geraldo Thomaz 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2010.55.13.png)
-
-De acordo com Geraldo Thomaz, [nesse vídeo](https://www.youtube.com/watch?v=NqTIzuOn5s8), **um dos maiores desafios** ao montar e manter uma empresa de software é **conseguir talentos**.
-
-Entretanto, a VTEX não irá reclamar da falta de talentos. Ao contrário, **eles irão produzir, treinar, capacitar e incentivar o _pool_ de talentos necessário** para ser a empresa líder que eles envisionam.
-
-
-***
+## Meus diferenciais
 
 Durante os últimos anos, **tenho aprendido sobre assuntos diversos e adquirido novas habilidades** - de LIBRAS, bordado e jardinagem à investimento financeiro e alimentação mais saudável. **É essa minha obsessão por aprender sobre todo e qualquer assunto que eu trago para esse novo trabalho.**
 
-Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza de que **eu sou essa pessoa talentosa em quem a VTEX deve investir**. Eu posso lhes garantir que minha curiosidade e vontade de aprender me guiarão no cumprimento desse desafio. 
+Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza que minha curiosidade e vontade de aprender me guiarão no cumprimento desse desafio. 
 
-![Gabrielle Nunes 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.01.png)
 
-![Gabrielle Nunes 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-10%20at%2016.01.20.png)
+## Vamos lá!
 
-Sim, Gabrielle! Você está certíssima! **Tudo que precisamos é de (amor e) vontade!**
-
-## Vamos lá, VTEX!
-
-**Me escolham! Eu estou pronta!**
+**Me escolham! Eu estou pronta para crescer com vocês!**
 
 ![Me escolham!](https://github.com/Deboraericksen/user-assistance-debora/blob/main/WhatsApp%20Image%202022-07-10%20at%2016.15.01.jpeg)
