@@ -61,17 +61,17 @@
 
 **2**. Curso finalizado - Documentação Técnica: Guia inicial rápido (em inglês) - **LinkedIn**
 
-**2**. Curso finalizado - Documentação de API com JSON e XML (em inglês) - **Udemy**
+**3**. Curso finalizado - Documentação de API com JSON e XML (em inglês) - **Udemy**
 
-**3**. Lendo o livro _The Products is Docs_ de **Christopher Gales**
+**4**. Lendo o livro _The Products is Docs_ de **Christopher Gales**
 
-**4**. Curso em andamento - Redação Técnica: Documentação de software (em inglês) - **Udemy**
+**5**. Curso em andamento - Redação Técnica: Documentação de software (em inglês) - **Udemy**
 
-**5**. Curso em andamento - Design Profissional de UX (em inglês) - **Google Coursera**
+**6**. Curso em andamento - Design Profissional de UX (em inglês) - **Google Coursera**
 
-**6**. Curso em andamento - Fundamentos de Programação - **LinkedIn**
+**7**. Curso em andamento - Fundamentos de Programação - **LinkedIn**
 
-**7**. Próximo curso - Documentação de API com REST (em inglês)- **Udemy**
+**8**. Próximo curso - Documentação de API com REST (em inglês)- **Udemy**
 
 
 ## Meus diferenciais
