@@ -61,7 +61,6 @@ Observe o título criado na imagem abaixo.
 
 Observe o exemplo na imagem abaixo. Note que selecionamos o quarto estilo de gráfico.
 
-![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2012.52.22.png)
 
 ### Como alterar a cor de todas colunas
 
