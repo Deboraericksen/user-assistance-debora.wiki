@@ -119,19 +119,10 @@ Para dar mais destaque a algum texto específico de seu gráfico, altere-o de fo
 
 1. Clique duas vezes sobre o texto que deseja alterar;
 2. Clique em **Início**;
-3. Altere a fonte, tamanho e cor das letras nos ícones correspondentes.
+3. Altere a fonte, tamanho, preenchimento e cor das letras nos ícones correspondentes.
 
-Observe o exemplo abaixo em que apenas o tamanho da fonte do título foi alterada.
+Observe o exemplo abaixo em que apenas as configurações do texto do título foram alteradas.
 
-![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2016.15.29.png)
-
-## Altere o tipo e tamanho da fonte do texto
-
-1. Clique em **Início**.
-2. Selecione o texto que deseja alterar.
-3. Altere a fonte e o tamanho do texto nas caixas de diálogo correspondentes.
-
-![Foto 7](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2016.26.45.png)
 
 ## Adicione linhas de grade ao gráfico
 
