@@ -84,7 +84,7 @@ Para dar destaque a apenas uma coluna, você pode alterar sua cor de forma indiv
 2. Observe o aparecimento de uma guia de ferramentas do lado direito da tela;
 3. Clique no balde de tinta ao lado da opção **Cor** dentro da opção **Preenchimento** para selecionar a cor desejada.
 
-Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a cor laranja. Nesse caso, o professor quis destacar a aluna que tirou a menor nota do grupo.
+Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a cor laranja, pois o professor quis destacar a aluna que tirou a menor nota do grupo.
 
 ![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.42.13.png)
 
@@ -99,16 +99,28 @@ Para fazer seu gráfico se destacar na página, você pode alterar a cor do plan
 
 Observe que no exemplo abaixo, selecionamos um fundo azul claro para o gráfico.
 
-![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.49.42.png)
+![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.35.33.png)
 
-## Altere a cor e estilo do texto do gráfico
+### Como alterar todos os textos do gráfico
+
+Dependendo da cor de fundo escolhida, será necessário alterar a cor dos textos. Você também pode querer alterar sua fonte e tamanho. Para isso:
+
+1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
+2. Clique em **Início**; 
+3. Altere a fonte, tamanho e cor das letras nos ícones correspondentes.
+
+Observe o exemplo abaixo em que todas os textos foram alterados igualmente.
 
 
-1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
-2. Selecione **Opções de texto** na guia de formatação que aparecerá do lado direito da tela. 
-3. Clique na opção **Cor** para alterar todos os textos igualmente.
-4. Altere apenas os textos desejados selecionando-os de forma individual e clique nas configurações que deseja alterar.
-4. Também é possível fazer essas alterações, selecionando o texto e clicando no botão **Início**. 
+### Como alterar apenas alguns textos do gráfico
+
+Para dar mais destaque a algum texto específico de seu gráfico, altere-o de forma individual.
+
+1. Clique duas vezes sobre o texto que deseja alterar;
+2. Clique em **Início**;
+3. Altere a fonte, tamanho e cor das letras nos ícones correspondentes.
+
+Observe o exemplo abaixo em que apenas o tamanho da fonte do título foi alterada.
 
 ![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2016.15.29.png)
 
