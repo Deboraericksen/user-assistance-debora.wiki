@@ -72,26 +72,37 @@ Caso queira, você pode alterar a cor de todas as colunas do seu gráfico.
 2. Clique em **Mudar cores** na guia de Ferramentas no topo da tela para abrir um menu suspenso de cores;
 3. Selecione uma das fileiras de cores para alterar a cor de todas as colunas.
 
+Observe o exemplo abaixo em que todas as colunas foram alteradas para laranja.
+
+![Foto 14](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.16.26.png)
+
 ### Como alterar a cor de apenas uma coluna
 
-Para dar destaque a apenas uma coluna, você pode alterar sua cor.
+Para dar destaque a apenas uma coluna, você pode alterar sua cor de forma individual.
 
 1. Clique duas vezes na coluna que deseja alterar;
 2. Observe o aparecimento de uma guia de ferramentas do lado direito da tela;
 3. Clique no balde de tinta ao lado da opção **Cor** dentro da opção **Preenchimento** para selecionar a cor desejada.
 
-Observe a imagem abaixo. Note que apenas a coluna 
+Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a cor laranja. Nesse caso, o professor quis destacar a aluna que tirou a menor nota do grupo.
 
 ![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.42.13.png)
 
-## Altere a cor de fundo do gráfico
+## Como alterar a cor de fundo do gráfico
 
-1. Clique duas vezes sobre o gráfico para selecioná-lo.
-2. Altere a cor de fundo do gráfico, selecionando a opção **Cor**, na guia de formatação que aparecerá do lado direito da tela. 
+Para fazer seu gráfico se destacar na página, você pode alterar a cor do plano de fundo.
+
+1. Clique duas vezes sobre o gráfico para selecioná-lo;
+2. Selecione **Formatar**;
+3. Selecione **Preenchimento de forma para exibir um menu suspenso com opções de cores;
+4. Escolha a cor de sua preferência.
+
+Observe que no exemplo abaixo, selecionamos um fundo azul claro para o gráfico.
 
 ![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.49.42.png)
 
 ## Altere a cor e estilo do texto do gráfico
+
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
 2. Selecione **Opções de texto** na guia de formatação que aparecerá do lado direito da tela. 
