@@ -10,26 +10,32 @@ Esse tutorial é para pessoas com conhecimento básico de Excel que desejam cria
 * Controle de peso de uma ou mais pessoas durante um período. 
 
 
-## Como inserir dados e criar um gráfico básico de colunas
+## Como inserir dados em uma planilha
 
-Para construir o gráfico, você precisa primeiramente inserir os dados em uma planilha. É a partir desses dados que o Excel irá construir a representação gráfica das informações. Para isso:
+Para construir o gráfico, você precisa primeiramente inserir os dados em uma planilha. 
 
 1. Abra o Excel;
 2. Insira as categorias no eixo alfabético da planilha;
-3. Insira os dados no eixo numérico da planilha;
-4. Destaque todos os campos;
-5. Clique em **Inserir** na barra superior;
-6. Selecione um modelo entre os modelos de gráfico de coluna;
-7. Se preferir, selecione a opção **Gráficos recomendados** para ver uma lista de sugestões;
-8. Confira o gráfico criado.
+3. Insira os dados no eixo numérico da planilha.
 
 Observe abaixo, uma planilha com nomes de alunos e suas respectivas notas em uma avaliação escolar. Veja como essas informações foram posicionadas na planilha.
 
 ![Foto 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2020.44.51.png)
 
+## Como criar um gráfico básico de colunas
+
+A partir dos dados inseridos na planilha, o Excel irá construir a representação gráfica das informações. 
+Para isso:
+
+1. Destaque todos os dados da planilha;
+2. Clique em **Inserir** na barra superior;
+3. Selecione um modelo entre os modelos de gráfico de coluna;
+4. Se preferir, selecione a opção **Gráficos recomendados** para ver uma lista de sugestões;
+5. Confira o gráfico criado.
+
 Após seguir os passos acima, veja o gráfico criado na imagem abaixo. Note que utilizamos o primeiro modelo de gráfico de colunas disponível no Excel.
 
-
+![Foto 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2020.49.28.png)
 
 ## Como customizar seu gráfico
 
@@ -50,7 +56,7 @@ Para deixar o assunto do gráfico mais claro, você pode alterar o seu título.
 
 Observe o título criado na imagem abaixo.
 
-![Foto 3](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.25.54.png)
+
 
 ### Como alterar o estilo do gráfico
 
