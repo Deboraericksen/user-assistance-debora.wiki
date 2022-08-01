@@ -1,46 +1,54 @@
 # Como criar um gráfico básico de colunas no Excel
 
-Este artigo explica como criar um gráfico de colunas em uma planilha do Microsoft Excel. As instruções abrangem Excel 2019, 2016, 2013, 2010; Excel para Microsoft 365 e Excel para Mac.
+Confira neste artigo, como criar gráficos de colunas utilizando o Microsoft Excel. O tutorial suporta as versões 2019, 2016, 2013 e 2010 do software.
 
-## O que é um gráfico de colunas?
+O gráfico de colunas é um dos modelos de gráficos mais utilizados por ser de fácil leitura e compreensão. Nesse tipo de gráfico, as categorias são organizadas ao longo do eixo horizontal e os valores, ao longo do eixo vertical.
 
-O gráfico de colunas é um dos modelos de gráficos mais utilizados pelos usuários de Excel por ser de fácil leitura e compreensão. Nesse tipo de gráfico, as categorias são organizadas ao longo do eixo horizontal e os valores, ao longo do eixo vertical.
-
-## Para quem é esse tutorial?
-
-Esse passo-a-passo é para pessoas com conhecimento básico de Excel que desejam criar gráficos para exibir informações como:
+Esse tutorial é para pessoas com conhecimento básico de Excel que desejam criar gráficos para exibir informações como:
 * Resultado de vendas por categorias específicas (por vendedor, por produto, por local, por tempo, etc.)
 * Evolução das notas de uma turma (ao longo de um mês, de uma etapa, do ano, etc.)
 * Controle de peso de uma ou mais pessoas durante um período. 
 
-## O que você aprenderá?
 
-Ao final desse tutorial, você terá aprendido a criar um gráfico de colunas simples no Excel para mostrar alterações de dados durante um período ou para ilustrar a comparação entre itens.
+## Como inserir dados
 
-## Insira os dados em uma planilha no Excel
+Para construir o gráfico, você precisa primeiramente inserir os dados em uma planilha. É a partir desses dados que o Excel irá construir a representação gráfica das informações. Para isso:
 
-1. Insira os dados necessários para a criação do gráfico em uma planilha no Excel. Certifique-se de criar uma coluna para cada categoria. 
+1. Abra o Excel;
+2. Insira as categorias no eixo alfabético da planilha;
+3. Insira os dados no eixo numérico da planilha;
+4. Selecione todos os campos;
+5. Clique em **Inserir** na barra superior;
+6. Selecione um modelo entre os modelos de gráfico de coluna;
+7. Se preferir, selecione a opção **Gráficos recomendados** para ver uma lista de sugestões;
+8. Confira o gráfico criado.
 
-No exemplo abaixo, você pode ver uma planilha com nomes de alunos e suas respectivas notas em uma avaliação escolar.
-
+### Exemplo:
+Observe abaixo, uma planilha com nomes de alunos e suas respectivas notas em uma avaliação escolar. Veja como essas informações foram posicionadas na planilha.
+ 
 ![foto 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.01.07.png)
 
-2. Destaque os dados que deseja inserir no gráfico.
-3. Selecione **Inserir**.
-4. Selecione um dos modelos de gráfico de coluna no grupo **Gráficos**. Caso esteja em dúvida, selecione a opção **Gráficos Recomendados** para ver uma lista de sugestões. 
+Após seguir os passos acima, veja o gráfico criado na imagem abaixo. Note que utilizamos o primeiro modelo de gráfico de colunas disponível no Excel.
 
 ![Foto 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.08.47.png)
 
-## Substitua o título do gráfico
+## Customização de gráfico
 
-1. Clique duas vezes sobre o título do gráfico e escreva o novo título. 
-Para criar um título em duas linhas separadas, pressione **Enter** antes da palavra que irá para a segunda linha. 
+Depois de criar o gráfico, você pode customizar o seu layout. 
+
+### Como substituir o título do gráfico
+
+1. Clique duas vezes sobre o título do gráfico para abrir uma caixa editável;
+2. Escreva o novo título. 
+3. Para criar um título em duas ou mais linhas separadas, pressione **Enter** antes da palavra que irá para a linha seguinte. 
+
+Observe o exemplo na imagem abaixo.
 
 ![Foto 3](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.25.54.png)
 
-## Altere o estilo do gráfico
+### Como alterar o estilo do gráfico
 
-1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
+1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Observe que no topo da tela, aparecem novas guias de Ferramentas para formatação do gráfico.
 3. Selecione a opção **Design** para alterar o design do gráfico.
 
