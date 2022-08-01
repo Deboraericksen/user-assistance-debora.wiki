@@ -32,14 +32,18 @@ Após seguir os passos acima, veja o gráfico criado na imagem abaixo. Note que 
 
 ![Foto 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.08.47.png)
 
-## Customização de gráfico
+## Como customizar seu gráfico
 
-Depois de criar o gráfico, você pode customizar o seu layout. 
+Depois de criar o gráfico, você pode customizar o seu layout. Sempre que um gráfico é criado ou selecionado no Excel, duas guias adicionais aparecem na faixa superior da tela. Essas guias de Ferramentas, Design e Formatação contêm opções de formatação e layout para os gráficos.
+
+Observe essas guias na imagem abaixo. 
 
 ### Como substituir o título do gráfico
 
+Para descrever o assunto do gráfico, você pode alterar o seu título.
+
 1. Clique duas vezes sobre o título do gráfico para abrir uma caixa editável;
-2. Escreva o novo título. 
+2. Escreva o novo título dentro da caixa editável;
 3. Para criar um título em duas ou mais linhas separadas, pressione **Enter** antes da palavra que irá para a linha seguinte. 
 
 Observe o exemplo na imagem abaixo.
@@ -48,14 +52,20 @@ Observe o exemplo na imagem abaixo.
 
 ### Como alterar o estilo do gráfico
 
+
+
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
-2. Observe que no topo da tela, aparecem novas guias de Ferramentas para formatação do gráfico.
+2. Observe que no topo da tela, aparecem novas guias de Ferramentas para formatação do gráfico;
 3. Selecione a opção **Design** para alterar o design do gráfico.
 
-## Altere a cor e aparência das colunas
+Observe o exemplo na imagem abaixo. Note que selecionamos o quarto estilo de gráfico.
 
-1. Clique uma vez sobre uma coluna do gráfico para mudar a cor de todas as colunas.
-2. Clique duas vezes sobre uma das colunas para mudar a cor somente da coluna selecionada.
+![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2012.52.22.png)
+
+### Altere a cor das colunas
+
+1. Clique uma vez sobre uma coluna do gráfico para mudar a cor de todas as colunas;
+2. Clique duas vezes sobre uma das colunas para mudar a cor somente da coluna selecionada;
 3. Altere a cor da(s) coluna(s) na guia de formatação que aparecerá do lado direito da tela clicando em **Cor** dentro da opção **Preenchimento**.
 4. Altere a aparência das colunas selecionando uma das opções - Sem preenchimento dentro da opção **Preenchimento**.
 
