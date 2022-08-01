@@ -44,11 +44,12 @@ Para criar um título em duas linhas separadas, pressione **Enter** antes da pal
 2. Observe que no topo da tela, aparecem novas guias de Ferramentas para formatação do gráfico.
 3. Selecione a opção **Design** para alterar o design do gráfico.
 
-## Altere a cor das colunas
+## Altere a cor e aparência das colunas
 
 1. Clique uma vez sobre uma coluna do gráfico para mudar a cor de todas as colunas.
 2. Clique duas vezes sobre uma das colunas para mudar a cor somente da coluna selecionada.
-3. Altere a cor da(s) coluna(s) na guia de formatação que aparecerá do lado direito da tela clicando em **Cor sólida** e, em seguida, em **Cor**.
+3. Altere a cor da(s) coluna(s) na guia de formatação que aparecerá do lado direito da tela clicando em **Cor** dentro da opção **Preenchimento**.
+4. Altere a aparência das colunas selecionando uma das opções - Sem preenchimento dentro da opção **Preenchimento**.
 
 ![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.42.13.png)
 
