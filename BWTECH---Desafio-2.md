@@ -10,26 +10,26 @@ Esse tutorial é para pessoas com conhecimento básico de Excel que desejam cria
 * Controle de peso de uma ou mais pessoas durante um período. 
 
 
-## Como inserir dados
+## Como inserir dados e criar um gráfico básico de colunas
 
 Para construir o gráfico, você precisa primeiramente inserir os dados em uma planilha. É a partir desses dados que o Excel irá construir a representação gráfica das informações. Para isso:
 
 1. Abra o Excel;
 2. Insira as categorias no eixo alfabético da planilha;
 3. Insira os dados no eixo numérico da planilha;
-4. Selecione todos os campos;
+4. Destaque todos os campos;
 5. Clique em **Inserir** na barra superior;
 6. Selecione um modelo entre os modelos de gráfico de coluna;
 7. Se preferir, selecione a opção **Gráficos recomendados** para ver uma lista de sugestões;
 8. Confira o gráfico criado.
 
-### Exemplo:
 Observe abaixo, uma planilha com nomes de alunos e suas respectivas notas em uma avaliação escolar. Veja como essas informações foram posicionadas na planilha.
- 
+
+![Foto 1](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2020.44.51.png)
 
 Após seguir os passos acima, veja o gráfico criado na imagem abaixo. Note que utilizamos o primeiro modelo de gráfico de colunas disponível no Excel.
 
-![Foto 2](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.08.47.png)
+
 
 ## Como customizar seu gráfico
 
