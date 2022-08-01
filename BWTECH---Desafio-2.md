@@ -111,6 +111,7 @@ Dependendo da cor de fundo escolhida, será necessário alterar a cor dos textos
 
 Observe o exemplo abaixo em que todas os textos foram alterados igualmente.
 
+![Foto 16](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.49.37.png)
 
 ### Como alterar apenas alguns textos do gráfico
 
