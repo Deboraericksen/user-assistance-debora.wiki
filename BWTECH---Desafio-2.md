@@ -39,14 +39,16 @@ Após seguir os passos acima, veja o gráfico criado na imagem abaixo. Note que 
 
 ## Como customizar seu gráfico
 
-Depois de criar o gráfico, você pode customizar o seu layout. 
-Sempre que um gráfico é criado ou selecionado no Excel, duas guias adicionais aparecem na faixa superior da tela. Essas guias contêm opções de formatação e layout para os gráficos.
+Depois de criar o gráfico, você pode customizar a sua aparência. 
+Sempre que um gráfico é criado ou selecionado no Excel, duas guias adicionais aparecem na faixa superior da tela. Essas guias contêm opções de formatação para os gráficos.
 
 Observe essas guias na imagem abaixo. 
 
-![Foto 12](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2013.05.56.png)
+![Foto 3](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2020.55.46.png)
 
-### Como substituir o título do gráfico
+
+### Como alterar o título do gráfico 
+
 
 Para deixar o assunto do gráfico mais claro, você pode alterar o seu título.
 
