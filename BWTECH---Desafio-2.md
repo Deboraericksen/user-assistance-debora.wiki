@@ -59,12 +59,14 @@ Observe o título criado na imagem abaixo.
 2. Observe que no topo da tela, aparecem novas guias de Ferramentas para formatação do gráfico;
 3. Selecione a opção **Design** para alterar o design do gráfico.
 
-Observe o exemplo na imagem abaixo. Note que selecionamos o quarto estilo de gráfico.
+Observe o exemplo na imagem abaixo. Note que selecionamos o quinto estilo de gráfico.
+
+![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.15.59.png)
 
 
 ### Como alterar a cor de todas colunas
 
-Para mudar as cor de todas as colunas, altere suas cores.
+Caso queira, você pode alterar a cor de todas as colunas do seu gráfico.
 
 1. Selecione o **fundo do gráfico** para selecionar o gráfico inteiro;
 2. Clique em **Mudar cores** na guia de Ferramentas no topo da tela para abrir um menu suspenso de cores;
