@@ -94,7 +94,7 @@ Para fazer seu gráfico se destacar na página, você pode alterar a cor do plan
 
 1. Clique duas vezes sobre o gráfico para selecioná-lo;
 2. Selecione **Formatar**;
-3. Selecione **Preenchimento de forma para exibir um menu suspenso com opções de cores;
+3. Selecione **Preenchimento de forma** para exibir um menu suspenso com opções de cores;
 4. Escolha a cor de sua preferência.
 
 Observe que no exemplo abaixo, selecionamos um fundo azul claro para o gráfico.
@@ -123,30 +123,48 @@ Para dar mais destaque a algum texto específico de seu gráfico, altere-o de fo
 
 Observe o exemplo abaixo em que apenas as configurações do texto do título foram alteradas.
 
+![Foto 17](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2015.01.42.png)
 
-## Adicione linhas de grade ao gráfico
+## Como adicionar e formatar linhas de grade ao gráfico
 
-1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
-2. Selecione **Adicionar elemento gráfico** abaixo da opção **Início** para abrir um menu suspenso.
-3. Selecione **Linhas de grade** e, em seguida, **Horizontal Principal**. 
-4. Clique sobre as linhas de grade e selecione a opção **Cor** na guia de formatação que aparecerá do lado direito da tela para alterar a cor.  
+Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas de grade. Caso o modelo de gráfico que você escolheu inicialmente já possua linhas de grade, você pode apenas formatá-las, alterando sua cor e largura, por exemplo.
+
+1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
+2. Selecione **Adicionar elemento gráfico** abaixo da opção **Início** para abrir um menu suspenso;
+3. Selecione **Linhas de grade** para abrir um menu suspenso com opções;
+4. Selecione **Horizontal Principal**;
+5. Clique sobre as linhas de grade para abrir uma guia de formatação do lado direito da tela;
+6. Clique sobre o lápis ao lado da opção **Cor** dentro da opção **Linha**;
+7. Clique dentro da caixa editável ao lado da opção **Largura** para aumentar ou diminuir a largura das linhas de grade. 
+
+Observe o exemplo abaixo em que a cor das linhas de grade foram alteradas para preto.
+
 ![Foto 8](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.07.45.png)
 
-## Formate a linha do eixo horizontal
+## Como formatar a linha do eixo horizontal
 
-1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
-2. Selecione a opção **Formatar**.
-3. Selecione a opção **Eixo horizontal (categoria)** abaixo do botão **Início**.
-4. Altere a cor e largura dentro da opção **Linha** para dar mais destaque à linha do eixo horizontal.
+Há uma linha do eixo X acima das informações do eixo X. Com as linhas de grade, pode ficar difícil ver essa linha. Altere a cor e a espessura dessa linha para dar mais destaque a ela.
+
+1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
+2. Selecione a opção **Formatar**;
+3. Selecione a opção **Eixo horizontal (categoria)** abaixo do botão **Início**;
+4. Altere a cor e largura dentro da opção **Linha** na guia de ferramentas do lado direito da tela.
+
+Observe como a linha do eixo X está mais larga na imagem abaixo. 
 
 ![Foto 9](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.15.43.png)
 
 ## Mova o gráfico para uma folha separada
 
-1. Clique duas vezes sobre o gráfico criado para selecioná-lo.
-2. Selecione a opção **Formatar**.
-3. Selecione a opção **Mover gráfico** no lado direito do topo da página.
-4. Escreva o nome da folha na caixa de diálogo **Nova folha**.
-5. Clique em **OK** para mover o gráfico para uma nova folha.
+Para facilitar a impressão do gráfico ou aliviar a quantidade de informações em uma mesma planilha, mova-o para uma folha separada. 
+
+1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
+2. Selecione a opção **Formatar**;
+3. Selecione a opção **Mover gráfico** no lado direito do topo da página;
+4. Escreva o nome da folha na caixa de diálogo **Nova folha**;
+5. Clique em **OK** para mover o gráfico para uma nova folha;
+6. Veja o seu gráfico em uma nova folha. 
+
+Observe como fazer essa ação nessa imagem abaixo.
 
 ![Foto 10](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.45.10.png)
