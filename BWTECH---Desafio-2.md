@@ -1,6 +1,6 @@
 # Como criar um gráfico básico de colunas no Excel
 
-Confira neste artigo, como criar gráficos de colunas utilizando o Microsoft Excel. O tutorial suporta as versões 2019, 2016, 2013 e Microsoft 365 com algumas pequenas divergências entre elas. 
+Confira neste artigo, como criar gráficos de colunas utilizando o Microsoft Excel. O tutorial suporta as versões 2013, 2016, 2019 e Microsoft 365 com algumas pequenas divergências entre elas. 
 
 O gráfico de colunas é um dos modelos de gráficos mais utilizados por ser de fácil leitura e compreensão. Nesse tipo de gráfico, as categorias são organizadas ao longo do eixo horizontal e os valores, ao longo do eixo vertical.
 
