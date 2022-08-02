@@ -58,7 +58,7 @@
 
 
 
-## How I am perfecting myself
+## How I have been perfecting myself
 
 **1**. Currently taking the course Technical Writing: How to write software documentation
 
