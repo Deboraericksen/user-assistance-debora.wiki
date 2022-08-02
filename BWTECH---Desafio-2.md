@@ -183,7 +183,7 @@ Para facilitar a impressão do gráfico ou aliviar a quantidade de informações
 5. Clique em **OK** para mover o gráfico para uma nova folha;
 6. Veja o seu gráfico em uma nova folha. 
 
-Observe como fazer essa ação nessa imagem abaixo.
+Observe como executar essa ação na imagem abaixo.
 
 ![Foto 14](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.11.png)
 
