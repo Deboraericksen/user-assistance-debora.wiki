@@ -73,13 +73,13 @@ Observe o exemplo na imagem abaixo. Note que selecionamos o quinto estilo de gr�
 
 Caso queira, você pode alterar a cor de todas as colunas do seu gráfico.
 
-1. Selecione o **fundo do gráfico** para selecionar o gráfico inteiro;
-2. Clique em **Mudar cores** na guia de Ferramentas no topo da tela para abrir um menu suspenso de cores;
-3. Selecione uma das fileiras de cores para alterar a cor de todas as colunas.
+1. Clique duas vezes sobre o gráfico para selecionar o gráfico inteiro;
+2. Clique em **Alterar cores** na guia de Ferramentas no topo da tela para abrir um menu suspenso de cores;
+3. Selecione uma paleta de cores para alterar a cor de todas as colunas.
 
-Observe o exemplo abaixo em que todas as colunas foram alteradas para laranja.
+Observe o exemplo abaixo em que todas as colunas foram alteradas para a cor laranja.
 
-![Foto 14](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.16.26.png)
+![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.13.40.png)
 
 ### Como alterar a cor de apenas uma coluna
 
@@ -87,7 +87,9 @@ Para dar destaque a apenas uma coluna, você pode alterar sua cor de forma indiv
 
 1. Clique duas vezes na coluna que deseja alterar;
 2. Observe o aparecimento de uma guia de ferramentas do lado direito da tela;
-3. Clique no balde de tinta ao lado da opção **Cor** dentro da opção **Preenchimento** para selecionar a cor desejada.
+3. Selecione a opção **Preenchimento**;
+4. Selecione a opção **Preenchimento sólido**;
+5. Clique no balde de tinta ao lado da opção **Cor** e escolha a cor de sua preferência.
 
 Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a cor laranja, pois o professor quis destacar a aluna que tirou a menor nota do grupo.
 
