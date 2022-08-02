@@ -161,7 +161,7 @@ Observe o exemplo abaixo em que a cor das linhas de grade foram alteradas para p
 
 ## Como formatar a linha do eixo horizontal
 
-Há uma linha do eixo X acima das informações deste eixo. Com as linhas de grade, pode ficar difícil ver essa linha. Altere a cor e a espessura dessa linha para diferenciá-la das linhas de grade.
+Há uma linha do eixo X acima das informações deste eixo. Com a adição das linhas de grade, pode ficar difícil ver a linha do eixo X. Altere a cor e a espessura dessa linha para diferenciá-la das linhas de grade.
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Selecione a opção **Formatar**;
