@@ -4,9 +4,10 @@
 
 O gráfico de colunas é um dos modelos de gráficos mais utilizados por ser de fácil leitura e compreensão. Nesse tipo de gráfico, as categorias são organizadas ao longo do eixo horizontal e os valores, ao longo do eixo vertical.
 
-Neste tutorial, você aprenderá como criar um gráfico básico de colunas no Excel. Este guia é destinado a pessoas com conhecimento básico na ferramenta que desejam gerar gráficos com informações diversas.
+Neste tutorial, você aprenderá como criar um gráfico básico de colunas no Excel. 
+Este guia é destinado a pessoas com conhecimento básico na ferramenta que desejam gerar gráficos com informações diversas.
 
-O tutorial pressupõe que você já tenha familiaridade com o Excel e domine conceitos como:
+O tutorial pressupõe que você já tenha familiaridade com o Excel, e domine conceitos como:
 
 * Colunas;
 * Linhas;
@@ -24,7 +25,7 @@ Esse tutorial suporta as versões 2019, 2016, 2013 e Microsoft 365 com algumas p
 
 ## Como inserir dados em uma planilha
 
-Para construir o gráfico, você precisa primeiramente inserir os dados em uma planilha. 
+Para construir o gráfico, você precisa, primeiramente, inserir os dados em uma planilha. 
 
 1. Abra o Excel;
 2. Insira as categorias no eixo alfabético da planilha;
@@ -76,7 +77,7 @@ Observe o título criado para evidenciar o tema do gráfico.
 2. Selecione a opção **Design do Gráfico** na guia do topo da tela;
 3. Selecione um dos modelos de gráfico.
 
-Observe o exemplo na imagem abaixo. Note que selecionamos o quinto estilo de gráfico.
+Observe o exemplo na imagem abaixo. Note que escolhemos o quinto estilo de gráfico.
 
 ![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.07.23.png)
 
