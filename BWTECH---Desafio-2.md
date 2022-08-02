@@ -85,7 +85,7 @@ Observe o exemplo abaixo em que todas as colunas foram alteradas para a cor lara
 Para dar destaque a apenas uma coluna, você pode alterar sua cor de forma individual.
 
 1. Clique duas vezes na coluna que deseja alterar;
-2. Observe o aparecimento de uma guia de ferramentas do lado direito da tela;
+2. Observe o aparecimento da guia **Formatar Pontos de Dados** do lado direito da tela;
 3. Selecione a opção **Preenchimento**;
 4. Selecione a opção **Preenchimento sólido**;
 5. Clique no balde de tinta ao lado da opção **Cor** e escolha a cor de sua preferência.
