@@ -106,11 +106,11 @@ Para fazer seu gráfico se destacar na página, você pode alterar a cor do plan
 
 Observe que no exemplo abaixo, selecionamos um fundo azul claro para o gráfico.
 
-![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.35.33.png)
+![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.27.08.png)
 
 ### Como alterar todos os textos do gráfico
 
-Dependendo da cor de fundo escolhida, será necessário alterar a cor dos textos. Você também pode querer alterar sua fonte e tamanho. Para isso:
+Você pode alterar a cor, tamanho e fonte dos textos do gráfico para deixá-los mais legíveis e mais destacados. Para isso:
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Clique em **Início**; 
