@@ -46,7 +46,6 @@ Observe essas guias na imagem abaixo.
 
 ![Foto 3](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2020.55.46.png)
 
-
 ### Como alterar o título do gráfico 
 
 Para deixar o assunto do gráfico mais claro, você pode alterar o seu título.
@@ -55,7 +54,7 @@ Para deixar o assunto do gráfico mais claro, você pode alterar o seu título.
 2. Escreva o novo título dentro da caixa editável;
 3. Para criar um título em duas ou mais linhas separadas, pressione **Enter** antes da palavra que irá para a linha seguinte. 
 
-Observe o título criado para evidenciar o tema do gráfico na imagem abaixo.
+Observe o título criado para evidenciar o tema do gráfico.
 
 ![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.00.25.png)
 
@@ -106,26 +105,26 @@ Para fazer seu gráfico se destacar na página, você pode alterar a cor do plan
 
 Observe que no exemplo abaixo, selecionamos um fundo azul claro para o gráfico.
 
-![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.27.08.png)
+![Foto 7](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.27.08.png)
 
 ### Como alterar todos os textos do gráfico
 
 Você pode alterar a cor, tamanho e fonte dos textos do gráfico para deixá-los mais legíveis e mais destacados. Para isso:
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
-2. Clique em **Início**; 
+2. Clique em **Página Inicial**; 
 3. Altere a fonte, tamanho e cor das letras nos ícones correspondentes.
 
-Observe o exemplo abaixo em que todas os textos foram alterados igualmente.
+Observe o exemplo abaixo em que as alterações foram aplicadas a todos os textos do gráfico.
 
-![Foto 16](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.49.37.png)
+![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.31.59.png)
 
 ### Como alterar apenas alguns textos do gráfico
 
 Para dar mais destaque a algum texto específico de seu gráfico, altere-o de forma individual.
 
-1. Clique duas vezes sobre o texto que deseja alterar;
-2. Clique em **Início**;
+1. Clique duas vezes sobre o texto que deseja alterar para abrir uma caixa editável;
+2. Clique em **Página Inicial**;
 3. Altere a fonte, tamanho, preenchimento e cor das letras nos ícones correspondentes.
 
 Observe o exemplo abaixo em que apenas as configurações do texto do título foram alteradas.
