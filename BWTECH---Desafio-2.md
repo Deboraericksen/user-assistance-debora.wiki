@@ -5,9 +5,9 @@ Confira neste artigo, como criar gráficos de colunas utilizando o Microsoft Exc
 O gráfico de colunas é um dos modelos de gráficos mais utilizados por ser de fácil leitura e compreensão. Nesse tipo de gráfico, as categorias são organizadas ao longo do eixo horizontal e os valores, ao longo do eixo vertical.
 
 Esse tutorial é para pessoas com conhecimento básico de Excel que desejam criar gráficos para exibir informações como:
-* Resultado de vendas por categorias específicas (por vendedor, por produto, por local, por tempo, etc.)
-* Evolução das notas escolares de uma turma (ao longo de um mês, de uma etapa, do ano, etc.)
-* Controle de peso de uma ou mais pessoas durante um período. 
+* Resultado de vendas por categorias específicas (por vendedor, por produto, por local, por tempo, etc.);
+* Evolução das notas escolares de uma turma em um período específico (um mês, um bimestre, um ano, etc.);
+* Controle de peso de uma ou mais pessoas durante um período (uma semana, uma quinzena, um mês, etc.).
 
 
 ## Como inserir dados em uma planilha
