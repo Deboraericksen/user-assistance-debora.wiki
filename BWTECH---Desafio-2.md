@@ -49,26 +49,23 @@ Observe essas guias na imagem abaixo.
 
 ### Como alterar o título do gráfico 
 
-
 Para deixar o assunto do gráfico mais claro, você pode alterar o seu título.
 
 1. Clique duas vezes sobre o título do gráfico para abrir uma caixa editável;
 2. Escreva o novo título dentro da caixa editável;
 3. Para criar um título em duas ou mais linhas separadas, pressione **Enter** antes da palavra que irá para a linha seguinte. 
 
-Observe o título criado na imagem abaixo.
+Observe o título criado para evidenciar o tema do gráfico na imagem abaixo.
 
-
+![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.00.25.png)
 
 ### Como alterar o estilo do gráfico
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
-2. Observe que no topo da tela, aparecem novas guias de Ferramentas para formatação do gráfico;
-3. Selecione a opção **Design** para alterar o design do gráfico.
+2. Selecione a opção **Design do Gráfico** na guia do topo da tela;
+3. Selecione um dos modelos de gráfico.
 
 Observe o exemplo na imagem abaixo. Note que selecionamos o quinto estilo de gráfico.
-
-![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2014.15.59.png)
 
 
 ### Como alterar a cor de todas colunas
