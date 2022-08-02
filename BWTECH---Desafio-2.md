@@ -185,3 +185,6 @@ Para facilitar a impressão do gráfico ou aliviar a quantidade de informações
 
 Observe como fazer essa ação nessa imagem abaixo.
 
+https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.11.png
+
+Observe como seu gráfico aparecerá em uma nova folha.
