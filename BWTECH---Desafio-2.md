@@ -131,21 +131,26 @@ Observe o exemplo abaixo em que apenas as configurações do texto do título fo
 
 ![Foto 10](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.38.09.png)
 
-## Como adicionar e formatar linhas de grade ao gráfico
+## Como adicionar ou retirar linhas de grade 
 
-Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas de grade. Caso o modelo de gráfico que você escolheu inicialmente já possua linhas de grade, você pode apenas formatá-las, alterando sua cor e largura, por exemplo.
+Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas de grade. Caso o modelo de gráfico selecionado já possua linhas de grade, você pode escolher removê-las.
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
-2. Selecione **Adicionar elemento gráfico** abaixo da opção **Início** para abrir um menu suspenso;
+2. Selecione **Adicionar elemento gráfico** na guia de Ferramentas no topo da tela;
 3. Selecione **Linhas de grade** para abrir um menu suspenso com opções;
-4. Selecione **Horizontal Principal**;
+4. Selecione **Horizontal Principal** para adicionar as linhas de grade.
+5. Efetue os passos 1,2,3 e 4 para remover linhas de grade já existentes no seu gráfico. 
+
+Observe o exemplo abaixo.
+
+
 5. Clique sobre as linhas de grade para abrir uma guia de formatação do lado direito da tela;
 6. Clique sobre o lápis ao lado da opção **Cor** dentro da opção **Linha**;
-7. Clique dentro da caixa editável ao lado da opção **Largura** para aumentar ou diminuir a largura das linhas de grade. 
+7. Clique dentro da caixa editável ao lado da opção **Largura** para aumentar ou diminuir a largura das linhas de grade.
 
-Observe o exemplo abaixo em que a cor das linhas de grade foram alteradas para preto.
 
-![Foto 8](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.07.45.png)
+
+![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.42.24.png)
 
 ## Como formatar a linha do eixo horizontal
 
