@@ -166,7 +166,7 @@ Há uma linha do eixo X acima das informações deste eixo. Com as linhas de gra
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Selecione a opção **Formatar**;
 3. Selecione a opção **Eixo horizontal (categoria)** abaixo do botão **Início**;
-4. Altere a cor e largura dentro da opção **Linha** na guia de ferramentas do lado direito da tela.
+4. Altere a cor e largura dentro da opção **Linha** na guia **Formatar Eixo** do lado direito da tela.
 
 Observe como a linha do eixo X está mais larga na imagem abaixo. 
 
