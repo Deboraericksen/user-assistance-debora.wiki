@@ -148,14 +148,16 @@ Observe o exemplo abaixo para inserir as linhas de grade.
 
 ### Como formatar as linhas de grade
 
-Você pode alterar a cor
-5. Clique sobre as linhas de grade para abrir uma guia de formatação do lado direito da tela;
-6. Clique sobre o lápis ao lado da opção **Cor** dentro da opção **Linha**;
-7. Clique dentro da caixa editável ao lado da opção **Largura** para aumentar ou diminuir a largura das linhas de grade.
+Você pode alterar a cor e largura das linhas de grade para dar mais destaque a elas.
 
+1. Clique sobre as linhas de grade para abrir a guia **Formatação Linhas de Grade Principais** do lado direito da tela;
+2. Clique sobre o lápis ao lado da opção **Cor** dentro da opção **Linha**;
+3. Selecione a cor desejada;
+4. Clique dentro da caixa editável ao lado da opção **Largura** para aumentar ou diminuir a largura das linhas de grade.
 
+Observe o exemplo abaixo em que a cor das linhas de grade foram alteradas para preta.
 
-![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.42.24.png)
+![Foto 12](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.54.28.png)
 
 ## Como formatar a linha do eixo horizontal
 
