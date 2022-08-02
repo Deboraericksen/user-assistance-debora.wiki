@@ -66,7 +66,7 @@ Observe o título criado para evidenciar o tema do gráfico.
 
 Observe o exemplo na imagem abaixo. Note que selecionamos o quinto estilo de gráfico.
 
-![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.07.23.png)
+![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.07.23.png)
 
 ### Como alterar a cor de todas colunas
 
@@ -78,7 +78,7 @@ Caso queira, você pode alterar a cor de todas as colunas do seu gráfico.
 
 Observe o exemplo abaixo em que todas as colunas foram alteradas para a cor laranja.
 
-![Foto 5](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.13.40.png)
+![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.13.40.png)
 
 ### Como alterar a cor de apenas uma coluna
 
@@ -92,7 +92,7 @@ Para dar destaque a apenas uma coluna, você pode alterar sua cor de forma indiv
 
 Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a cor laranja, pois o professor quis destacar a menor nota do grupo.
 
-![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.21.04.png)
+![Foto 7](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.21.04.png)
 
 ## Como alterar a cor de fundo do gráfico
 
@@ -105,7 +105,7 @@ Para fazer seu gráfico se destacar na página, você pode alterar a cor do plan
 
 Observe que no exemplo abaixo, selecionamos um fundo azul claro para o gráfico.
 
-![Foto 7](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.27.08.png)
+![Foto 8](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.27.08.png)
 
 ### Como alterar todos os textos do gráfico
 
@@ -117,7 +117,7 @@ Você pode alterar a cor, tamanho e fonte dos textos do gráfico para deixá-los
 
 Observe o exemplo abaixo em que as alterações foram aplicadas a todos os textos do gráfico.
 
-![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.31.59.png)
+![Foto 9](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.31.59.png)
 
 ### Como alterar apenas alguns textos do gráfico
 
@@ -129,7 +129,7 @@ Para dar mais destaque a algum texto específico de seu gráfico, altere-o de fo
 
 Observe o exemplo abaixo em que apenas as configurações do texto do título foram alteradas.
 
-![Foto 17](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-08-01%20at%2015.01.42.png)
+![Foto 10](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.38.09.png)
 
 ## Como adicionar e formatar linhas de grade ao gráfico
 
