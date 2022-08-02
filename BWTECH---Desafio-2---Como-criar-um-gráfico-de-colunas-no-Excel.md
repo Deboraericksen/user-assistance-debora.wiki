@@ -209,6 +209,8 @@ Neste artigo, você aprendeu a inserir dados em uma planilha do Excel, a criar e
 
 ## Próximos passos
 
-Para continuar aprendendo, obtenha mais informações sobre o Microsoft Excel nos artigos e vídeos relacionados abaixo:
+Para continuar aprendendo, obtenha mais informações sobre o Microsoft Excel nos artigos e vídeo relacionados abaixo:
 
-[Link 1 ](https://support.microsoft.com/pt-br/office/apresentar-os-dados-em-um-gr%C3%A1fico-de-colunas-d89050ba-e6b6-47de-b090-e9ab353c4c00)
+[* Apresentar os dados em um gráfico de colunas ](https://support.microsoft.com/pt-br/office/apresentar-os-dados-em-um-gr%C3%A1fico-de-colunas-d89050ba-e6b6-47de-b090-e9ab353c4c00)
+[* Criar um gráfico do início ao fim](https://support.microsoft.com/pt-br/office/criar-um-gr%C3%A1fico-do-in%C3%ADcio-ao-fim-0baf399e-dd61-4e18-8a73-b3fd5d5680c2)
+[* Como fazer gráficos no Excel do Zero](https://www.youtube.com/watch?v=_fEPjPaHv4c)
