@@ -139,7 +139,7 @@ Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas 
 2. Selecione **Adicionar Elemento de Gráfico** na guia de Ferramentas no topo da tela;
 3. Selecione **Linhas de Grade** para abrir um menu suspenso com opções;
 4. Selecione **Horizontal Principal Primário** para adicionar as linhas de grade.
-5. Efetue os passos 1,2,3 e 4 para remover linhas de grade já existentes no seu gráfico. 
+5. Execute os passos 1,2,3 e 4 para remover linhas de grade já existentes no seu gráfico. 
 
 Observe o exemplo abaixo com as linhas de grades adicionadas.
 
