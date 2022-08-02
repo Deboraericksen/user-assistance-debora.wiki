@@ -138,7 +138,7 @@ Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Selecione **Adicionar elemento gráfico** na guia de Ferramentas no topo da tela;
 3. Selecione **Linhas de grade** para abrir um menu suspenso com opções;
-4. Selecione **Horizontal Principal** para adicionar as linhas de grade.
+4. Selecione **Horizontal Principal Primário** para adicionar as linhas de grade.
 5. Efetue os passos 1,2,3 e 4 para remover linhas de grade já existentes no seu gráfico. 
 
 Observe o exemplo abaixo para inserir as linhas de grade.
@@ -185,10 +185,10 @@ Para facilitar a impressão do gráfico ou aliviar a quantidade de informações
 
 Observe como fazer essa ação nessa imagem abaixo.
 
-https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.11.png
+![Foto 14](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.11.png)
 
 Observe abaixo como seu gráfico aparecerá em uma nova folha.
 
-![Foto 14](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.29.png)
+![Foto 15](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.29.png)
 
 Pronto! Agora você já sabe como criar um gráfico básico de colunas no Excel. 
