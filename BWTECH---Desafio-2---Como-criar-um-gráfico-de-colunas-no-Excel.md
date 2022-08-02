@@ -144,7 +144,7 @@ Observe o exemplo abaixo em que apenas as configurações do texto do título fo
 
 ![Foto 10](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.38.09.png)
 
-## Como adicionar ou remover linhas de grade 
+### Como adicionar ou remover linhas de grade 
 
 Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas de grade. Caso o modelo de gráfico selecionado já possua linhas de grade, você pode escolher removê-las.
 
@@ -172,7 +172,7 @@ Observe o exemplo abaixo em que a cor das linhas de grade foram alteradas para p
 
 ![Foto 12](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.54.28.png)
 
-## Como formatar a linha do eixo horizontal
+### Como formatar a linha do eixo horizontal
 
 Há uma linha do eixo X acima das informações deste eixo. Com a adição das linhas de grade, pode ficar difícil ver a linha do eixo X. Altere a cor e a espessura dessa linha para diferenciá-la das linhas de grade.
 
@@ -185,7 +185,7 @@ Observe como a linha do eixo X está mais larga na imagem abaixo.
 
 ![Foto 13](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.00.45.png)
 
-## Mova o gráfico para uma folha separada
+### Mova o gráfico para uma folha separada
 
 Para facilitar a impressão do gráfico ou aliviar a quantidade de informações em uma mesma planilha, mova-o para uma folha separada. 
 
