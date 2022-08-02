@@ -179,7 +179,7 @@ Para facilitar a impressão do gráfico ou aliviar a quantidade de informações
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Selecione a opção **Formatar**;
 3. Selecione a opção **Mover gráfico** no lado direito do topo da página;
-4. Escreva o nome da folha na caixa de diálogo **Nova folha**;
+4. Escreva o nome da folha na caixa de diálogo **Nova planilha**;
 5. Clique em **OK** para mover o gráfico para uma nova folha;
 6. Veja o seu gráfico em uma nova folha. 
 
