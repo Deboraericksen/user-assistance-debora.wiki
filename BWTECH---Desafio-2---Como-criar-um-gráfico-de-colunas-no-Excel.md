@@ -23,6 +23,8 @@ Ao final desse tutorial, você será capaz de:
 
 Esse tutorial suporta as versões 2019, 2016, 2013 e Microsoft 365 com algumas pequenas divergências entre elas. Para prosseguir, é necessário que você esteja utilizando alguma dessas versões.
 
+Caso você possua a versão 2010, clique [aqui](https://edu.gcfglobal.org/pt/microsoft-excel-2010/as-ferramentas-dos-graficos/1/) para acessar outro tutorial.
+
 ## Como inserir dados em uma planilha
 
 Para construir o gráfico, você precisa, primeiramente, inserir os dados em uma planilha. 
