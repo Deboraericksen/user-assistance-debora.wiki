@@ -1,14 +1,26 @@
 # Como criar um gráfico básico de colunas no Excel
 
-Confira neste artigo, como criar gráficos de colunas utilizando o Microsoft Excel. O tutorial suporta as versões 2013, 2016, 2019 e Microsoft 365 com algumas pequenas divergências entre elas. 
+## Visão Geral
 
 O gráfico de colunas é um dos modelos de gráficos mais utilizados por ser de fácil leitura e compreensão. Nesse tipo de gráfico, as categorias são organizadas ao longo do eixo horizontal e os valores, ao longo do eixo vertical.
 
-Esse tutorial é para pessoas com conhecimento básico de Excel que desejam criar gráficos para exibir informações como:
-* Resultado de vendas por categorias específicas (por vendedor, por produto, por local, por tempo, etc.);
-* Evolução das notas escolares de uma turma em um período específico (um mês, um bimestre, um ano, etc.);
-* Controle de peso de uma ou mais pessoas durante um período (uma semana, uma quinzena, um mês, etc.).
+Neste tutorial, você aprenderá como criar um gráfico básico de colunas no Excel. Este guia é destinado a pessoas com conhecimento básico na ferramenta que desejam gerar gráficos com informações diversas.
 
+O tutorial pressupõe que você já tenha familiaridade com o Excel e domine conceitos como:
+
+* Colunas;
+* Linhas;
+* Inserção de dados básicos no Excel.
+
+Ao final desse tutorial, você será capaz de:
+
+* Inserir dados em uma planilha;
+* Criar um gráfico básico de colunas;
+* Customizar seu gráfico. 
+
+## Antes de você começar
+
+Esse tutorial suporta as versões 2019, 2016, 2013 e Microsoft 365 com algumas pequenas divergências entre elas. Para prosseguir, é necessário que você esteja utilizando alguma dessas versões.
 
 ## Como inserir dados em uma planilha
 
@@ -191,4 +203,12 @@ Observe abaixo como seu gráfico aparecerá em uma nova folha.
 
 ![Foto 15](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.29.png)
 
-Pronto! Agora você já sabe como criar um gráfico básico de colunas no Excel. 
+## Resumo
+
+Neste artigo, você aprendeu a inserir dados em uma planilha do Excel, a criar e customizar um gráfico básico de colunas.
+
+## Próximos passos
+
+Para continuar aprendendo, obtenha mais informações sobre o Microsoft Excel nos artigos e vídeos relacionados abaixo:
+
+[Link 1 ](https://support.microsoft.com/pt-br/office/apresentar-os-dados-em-um-gr%C3%A1fico-de-colunas-d89050ba-e6b6-47de-b090-e9ab353c4c00)
