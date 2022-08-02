@@ -187,4 +187,8 @@ Observe como fazer essa ação nessa imagem abaixo.
 
 https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.11.png
 
-Observe como seu gráfico aparecerá em uma nova folha.
+Observe abaixo como seu gráfico aparecerá em uma nova folha.
+
+![Foto 14](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.05.29.png)
+
+Pronto! Agora você já sabe como criar um gráfico básico de colunas no Excel. 
