@@ -52,7 +52,7 @@ Para deixar o assunto do gráfico mais claro, você pode alterar o seu título.
 
 1. Clique duas vezes sobre o título do gráfico para abrir uma caixa editável;
 2. Escreva o novo título dentro da caixa editável;
-3. Para criar um título em duas ou mais linhas separadas, pressione **Enter** antes da palavra que irá para a linha seguinte. 
+3. Para criar um título em duas ou mais linhas separadas, pressione a tecla **Enter** antes da palavra que irá para a linha seguinte. 
 
 Observe o título criado para evidenciar o tema do gráfico.
 
