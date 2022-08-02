@@ -131,17 +131,17 @@ Observe o exemplo abaixo em que apenas as configurações do texto do título fo
 
 ![Foto 10](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.38.09.png)
 
-## Como adicionar ou retirar linhas de grade 
+## Como adicionar ou remover linhas de grade 
 
 Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas de grade. Caso o modelo de gráfico selecionado já possua linhas de grade, você pode escolher removê-las.
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Selecione **Adicionar elemento gráfico** na guia de Ferramentas no topo da tela;
-3. Selecione **Linhas de grade** para abrir um menu suspenso com opções;
+3. Selecione **Linhas de Grade** para abrir um menu suspenso com opções;
 4. Selecione **Horizontal Principal Primário** para adicionar as linhas de grade.
 5. Efetue os passos 1,2,3 e 4 para remover linhas de grade já existentes no seu gráfico. 
 
-Observe o exemplo abaixo para inserir as linhas de grade.
+Observe o exemplo abaixo para adicionar as linhas de grade.
 
 ![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.51.17.png)
 
