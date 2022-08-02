@@ -107,7 +107,7 @@ Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a
 
 ![Foto 7](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.21.04.png)
 
-## Como alterar a cor de fundo do gráfico
+### Como alterar a cor de fundo do gráfico
 
 Para fazer seu gráfico se destacar na página, você pode alterar a cor do plano de fundo.
 
