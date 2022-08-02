@@ -141,7 +141,7 @@ Para facilitar a leitura dos dados de seu gráfico, você pode adicionar linhas 
 4. Selecione **Horizontal Principal Primário** para adicionar as linhas de grade.
 5. Efetue os passos 1,2,3 e 4 para remover linhas de grade já existentes no seu gráfico. 
 
-Observe o exemplo abaixo para adicionar as linhas de grade.
+Observe o exemplo abaixo com as linhas de grades adicionadas.
 
 ![Foto 11](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.51.17.png)
 
@@ -150,7 +150,7 @@ Observe o exemplo abaixo para adicionar as linhas de grade.
 
 Você pode alterar a cor e largura das linhas de grade para dar mais destaque a elas.
 
-1. Clique sobre as linhas de grade para abrir a guia **Formatação Linhas de Grade Principais** do lado direito da tela;
+1. Clique sobre as linhas de grade para abrir a guia **Formatar Linhas de Grade Principais** do lado direito da tela;
 2. Clique sobre o lápis ao lado da opção **Cor** dentro da opção **Linha**;
 3. Selecione a cor desejada;
 4. Clique dentro da caixa editável ao lado da opção **Largura** para aumentar ou diminuir a largura das linhas de grade.
