@@ -161,7 +161,7 @@ Observe o exemplo abaixo em que a cor das linhas de grade foram alteradas para p
 
 ## Como formatar a linha do eixo horizontal
 
-Há uma linha do eixo X acima das informações do eixo X. Com as linhas de grade, pode ficar difícil ver essa linha. Altere a cor e a espessura dessa linha para dar mais destaque a ela.
+Há uma linha do eixo X acima das informações deste eixo. Com as linhas de grade, pode ficar difícil ver essa linha. Altere a cor e a espessura dessa linha para diferenciá-la das linhas de grade.
 
 1. Clique duas vezes sobre o gráfico criado para selecioná-lo;
 2. Selecione a opção **Formatar**;
@@ -170,7 +170,7 @@ Há uma linha do eixo X acima das informações do eixo X. Com as linhas de grad
 
 Observe como a linha do eixo X está mais larga na imagem abaixo. 
 
-![Foto 9](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.15.43.png)
+![Foto 13](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2022.00.45.png)
 
 ## Mova o gráfico para uma folha separada
 
@@ -185,4 +185,3 @@ Para facilitar a impressão do gráfico ou aliviar a quantidade de informações
 
 Observe como fazer essa ação nessa imagem abaixo.
 
-![Foto 10](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2017.45.10.png)
