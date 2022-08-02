@@ -125,7 +125,7 @@ Para dar mais destaque a algum texto específico de seu gráfico, altere-o de fo
 
 1. Clique duas vezes sobre o texto que deseja alterar para abrir uma caixa editável;
 2. Clique em **Página Inicial**;
-3. Altere a fonte, tamanho, preenchimento e cor das letras nos ícones correspondentes.
+3. Altere a fonte, tamanho, preenchimento da caixa e cor das letras nos ícones correspondentes.
 
 Observe o exemplo abaixo em que apenas as configurações do texto do título foram alteradas.
 
