@@ -67,6 +67,7 @@ Observe o título criado para evidenciar o tema do gráfico na imagem abaixo.
 
 Observe o exemplo na imagem abaixo. Note que selecionamos o quinto estilo de gráfico.
 
+![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.07.23.png)
 
 ### Como alterar a cor de todas colunas
 
