@@ -168,7 +168,7 @@ Você pode alterar a cor e largura das linhas de grade para dar mais destaque a 
 3. Selecione a cor desejada;
 4. Clique dentro da caixa editável ao lado da opção **Largura** para aumentar ou diminuir a largura das linhas de grade.
 
-Observe o exemplo abaixo em que a cor das linhas de grade foram alteradas para preta.
+Observe o exemplo abaixo em que a cor das linhas de grade foi alterada para preta.
 
 ![Foto 12](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.54.28.png)
 
