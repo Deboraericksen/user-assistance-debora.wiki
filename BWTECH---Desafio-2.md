@@ -91,9 +91,9 @@ Para dar destaque a apenas uma coluna, você pode alterar sua cor de forma indiv
 4. Selecione a opção **Preenchimento sólido**;
 5. Clique no balde de tinta ao lado da opção **Cor** e escolha a cor de sua preferência.
 
-Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a cor laranja, pois o professor quis destacar a aluna que tirou a menor nota do grupo.
+Observe a imagem abaixo. Note que apenas a penúltima coluna foi alterada para a cor laranja, pois o professor quis destacar a menor nota do grupo.
 
-![Foto 4](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Screen%20Shot%202022-07-31%20at%2015.42.13.png)
+![Foto 6](https://github.com/Deboraericksen/user-assistance-debora/blob/main/Captura%20de%20Tela%202022-08-01%20a%CC%80s%2021.21.04.png)
 
 ## Como alterar a cor de fundo do gráfico
 
