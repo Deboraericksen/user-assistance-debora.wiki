@@ -53,7 +53,7 @@ Após seguir os passos acima, veja o gráfico criado na imagem abaixo. Note que 
 ## Como customizar seu gráfico
 
 Depois de criar o gráfico, você pode customizar a sua aparência. 
-Sempre que um gráfico é criado ou selecionado no Excel, duas guias adicionais aparecem na faixa superior da tela. Essas guias contêm opções de formatação para os gráficos.
+Sempre que um gráfico é criado ou selecionado no Excel, duas guias adicionais aparecem na faixa superior da tela. Essas guias de Ferramentas contêm opções de formatação para os gráficos.
 
 Observe essas guias na imagem abaixo. 
 
