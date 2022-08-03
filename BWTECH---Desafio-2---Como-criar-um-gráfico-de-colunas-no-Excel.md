@@ -28,8 +28,8 @@ Esse tutorial suporta as versões 2019, 2016, 2013 e Microsoft 365 com algumas p
 Para construir o gráfico, você precisa, primeiramente, inserir os dados em uma planilha. 
 
 1. Abra o Excel;
-2. Insira as categorias no eixo alfabético da planilha;
-3. Insira os dados no eixo numérico da planilha.
+2. Insira as categorias em uma linha da planilha;
+3. Insira os valores correspondentes a cada categoria na linha abaixo.
 
 Observe abaixo, uma planilha com nomes de alunos e suas respectivas notas em uma avaliação escolar. Veja como essas informações foram posicionadas na planilha.
 
