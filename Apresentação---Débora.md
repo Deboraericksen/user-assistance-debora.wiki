@@ -76,7 +76,7 @@
 
 ## Meus diferenciais
 
-Durante os últimos anos, **tenho aprendido sobre assuntos diversos e adquirido novas habilidades** - de LIBRAS, bordado e jardinagem investimento financeiro e alimentação mais saudável. **É essa minha obsessão por aprender sobre todo e qualquer assunto que eu trago para esse novo trabalho.**
+Durante os últimos anos, **tenho aprendido sobre assuntos diversos e adquirido novas habilidades** - de LIBRAS, bordado e jardinagem a investimento financeiro e alimentação mais saudável. **É essa minha obsessão por aprender sobre todo e qualquer assunto que eu trago para esse novo trabalho.**
 
 Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza que minha curiosidade e vontade de aprender me guiarão no cumprimento desse desafio. 
 
