@@ -83,6 +83,6 @@ Portanto, embora eu não possua todas as _hard skills_ ainda, tenho certeza que 
 
 ## Vamos lá!
 
-**Me escolham! Eu estou pronta para crescer com vocês!**
+Eu estou pronta para crescer com vocês!**
 
 ![Me escolham!](https://github.com/Deboraericksen/user-assistance-debora/blob/main/WhatsApp%20Image%202022-07-10%20at%2016.15.01.jpeg)
