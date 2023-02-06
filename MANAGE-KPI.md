@@ -191,9 +191,9 @@ It must be removed because NetChart will return the result as 0 in cases where t
 
 Removing **nvl** part from KPI: 
 
-**decode(sum(NBR_OF_RLS),0,NULL, round(10*log(10,( SUM( (0.001 * power( 10, ( (-10+(AVE_TRX_FOR_RL_IN_CELL/2 ) )/10) ) ) * (NBR_OF_RLS) ) /SUM(NBR_OF_RLS ) ) /0.001 ) ,2) ) 
+**decode(sum(NBR_OF_RLS),0,NULL, round(10*log(10,( SUM( (0.001 * power( 10, ( (-10+(AVE_TRX_FOR_RL_IN_CELL/2 ) )/10) ) ) * (NBR_OF_RLS) ) /SUM(NBR_OF_RLS ) ) /0.001 ) ,2) )** 
 
-decode(x, y, z, w)** – Oracle function. If **x=y** result is **z**, otherwise result is **w**. The purpose here is to check if **NBR_OF_RLS** is zero. If yes, formula result is null, otherwise result is round ( … ). 
+**decode(x, y, z, w)** – Oracle function. If **x=y** result is **z**, otherwise result is **w**. The purpose here is to check if **NBR_OF_RLS** is zero. If yes, formula result is null, otherwise result is round ( … ). 
 
 It can be removed, because in MySQL, this part is not needed. 
 
