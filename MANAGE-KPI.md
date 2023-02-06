@@ -16,9 +16,9 @@ Manage your own customized KPI directly in the interface or by importing a text 
 * [NetChart customized formula](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#netchart-customized-formula)
 * [Edit/delete multivendor KPIs](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#editdelete-multivendor-kpis)
 * [Formula Oracle X MySQL](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#formula-oracle-x-mysql)
-* Create KPIs importing a text file 
-* Export KPIs
-* Common errors
+* [Create KPIs importing a text file](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#create-kpis-importing-a-text-file) 
+* [Export KPIs](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#export-kpis)
+* [Common errors](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#common-errors)
 
 ## How to use
 
