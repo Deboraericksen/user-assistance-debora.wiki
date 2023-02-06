@@ -4,18 +4,18 @@ Manage your own customized KPI directly in the interface or by importing a text 
 
 * [How to use](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI/_edit#how-to-use)
 * [Single vendor/tech KPIs](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI/_edit#single-vendortech-kpis)
-* Choose a network element
-* Create a new KPI
-* Edit an existing KPI
-* Export a KPI
-* Delete a KPI
-* Special functions
-* Multivendor KPIs
-* Create multivendor KPIs
-* NetChart standard formula 
-* NetChart customized formula 
-* Edit/delete multivendor KPIs
-* Formula ORACLE x MySQL 
+* [Choose a network element](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#choose-a-network-element)
+* [Create a new KPI](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#create-a-new-kpi)
+* [Edit an existing KPI](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#edit-an-existing-kpi)
+* [Export a KPI](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#export-a-kpi)
+* [Delete a KPI](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#delete-a-kpi)
+* [Special functions](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#special-functions)
+* [Multivendor KPIs](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#multivendor-kpis)
+* [Create multivendor KPIs](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#create-multivendor-kpis)
+* [NetChart standard formula](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#netchart-standard-formula)
+* [NetChart customized formula](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#netchart-customized-formula)
+* [Edit/delete multivendor KPIs](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#editdelete-multivendor-kpis)
+* [Formula Oracle X MySQL](https://github.com/Deboraericksen/user-assistance-debora/wiki/MANAGE-KPI#formula-oracle-x-mysql)
 * Create KPIs importing a text file 
 * Export KPIs
 * Common errors
@@ -183,9 +183,9 @@ See an example of where this adaptation was necessary. Observe that the formulas
 
 Original formula: 
 
-**nvl(decode(sum(NBR_OF_RLS),0,NULL, round(10*log(10,( SUM( (0.001 * power( 10, ( (-10+(AVE_TRX_FOR_RL_IN_CELL/2 ) )/10) ) ) * (NBR_OF_RLS) ) /SUM(NBR_OF_RLS ) ) /0.001 ) ,2) ),0) 
+**nvl(decode(sum(NBR_OF_RLS),0,NULL, round(10*log(10,( SUM( (0.001 * power( 10, ( (-10+(AVE_TRX_FOR_RL_IN_CELL/2 ) )/10) ) ) * (NBR_OF_RLS) ) /SUM(NBR_OF_RLS ) ) /0.001 ) ,2) ),0)** 
 
-nvl(x,y) –** Oracle function that substitutes result of formula with y if x = null. 
+**nvl(x,y) –** Oracle function that substitutes result of formula with y if x = null. 
 
 It must be removed because NetChart will return the result as 0 in cases where the KPI value is null. 
 
@@ -206,7 +206,7 @@ It’s exactly the same as in NetChart (the only difference is that NetChart for
 **round( 10*log(10, ( SUM( (0.001*power( 10,( (-10+(t33.AVE_TRX_FOR_RL_IN_CELL/2 ) )/10 ) ) ) * (t33.NBR_OF_RLS) ) /SUM( t33.NBR_OF_RLS ) ) /0.001 ) ,2)**
 
 
-##Create KPIs importing a text file 
+## Create KPIs importing a text file 
 
 To create one or more KPIs by importing a text file,
  
